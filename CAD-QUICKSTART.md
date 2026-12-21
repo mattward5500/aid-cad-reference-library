@@ -2,7 +2,7 @@
 
 ## Without a coding agent
 
-Choose a model from [CATALOG.md](CATALOG.md), then read its notes and preview. Extract the verified model ZIP from the [v0.1.0 release](../../releases/tag/v0.1.0). The top folder is `AiD CAD Reference Library/`; within it, go to `models/<id>/`. The STEP is the reference for a CAD import, and the 3MF is for a slicer or mesh-based check.
+Choose a model from [CATALOG.md](CATALOG.md), then read its notes and preview. Extract the verified model ZIP from the [v0.1.0 release](https://github.com/mattward5500/aid-cad-reference-library/releases/tag/v0.1.0). The top folder is `AiD CAD Reference Library/`; within it, go to `models/<id>/`. The STEP is the reference for a CAD import, and the 3MF is for a slicer or mesh-based check.
 
 A signed-in GitHub CLI can retrieve the exact asset from this private repo:
 

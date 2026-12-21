@@ -5,7 +5,7 @@
 ## Start here
 
 1. Browse [the catalog](CATALOG.md) or filter [index.csv](index.csv). Coding agents can query [index.json](index.json) and follow [AGENTS.md](AGENTS.md).
-2. Download **AiD-CAD-Reference-Library-v0.1.0.zip** from the [v0.1.0 release](../../releases/tag/v0.1.0) and extract it. Repository access is required. GitHub’s automatically generated source ZIP is **not** the model pack.
+2. Download **AiD-CAD-Reference-Library-v0.1.0.zip** from the [v0.1.0 release](https://github.com/mattward5500/aid-cad-reference-library/releases/tag/v0.1.0) and extract it. Repository access is required. GitHub’s automatically generated source ZIP is **not** the model pack.
 3. Open the chosen model folder. Read its build notes and `reference.json`, then import the matching STEP as reference geometry. Use 3MF for slicer reference and the PNG for a quick preview.
 4. For an editable model, rebuild the relevant features natively in your target CAD app. A STEP import does not bring over the original timeline, constraints, user parameters, material library, or active joints.
 
