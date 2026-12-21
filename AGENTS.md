@@ -1,6 +1,6 @@
 # Instructions for coding agents
 
-Use this as a **reference library**, not as a plugin or a native SolidCraft-to-Fusion translator. Work in the user’s selected CAD environment. Do not modify the source models.
+Use this as a **reference library**, not as a plugin or a native CAD translator. Work in the user’s selected CAD environment. Do not modify the source models.
 
 1. **Route by design intent.** Search `index.json` by `use_for`, tags, name and `teaches`. Pick no more than three relevant examples. State the exact IDs and the specific feature or interface you intend to learn from. Do not load all 100 models into context.
 2. **Read with purpose.** For each selected entry, load only its `README.md` and `reference.json`. Verify units, dimensions and ranges; identify what changes and what stays fixed. For purchased hardware, confirm the actual part or supplier drawing before making fit claims.

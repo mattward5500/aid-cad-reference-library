@@ -2,15 +2,15 @@
 
 ## Without a coding agent
 
-Choose a model from [CATALOG.md](CATALOG.md), then read its notes and preview. Extract the verified model ZIP from the [v0.1.1 release](https://github.com/mattward5500/aid-cad-reference-library/releases/tag/v0.1.1). The top folder is `AiD CAD Reference Library/`; within it, go to `models/<id>/`. The STEP is the reference for a CAD import, and the 3MF is for a slicer or mesh-based check.
+Choose a model from [CATALOG.md](CATALOG.md), then read its notes and preview. Extract the verified model ZIP from the [v0.1.2 release](https://github.com/mattward5500/aid-cad-reference-library/releases/tag/v0.1.2). The top folder is `AiD CAD Reference Library/`; within it, go to `models/<id>/`. The STEP is the reference for a CAD import, and the 3MF is for a slicer or mesh-based check.
 
 GitHub CLI can retrieve the exact asset:
 
 ```sh
-gh release download v0.1.1 --repo mattward5500/aid-cad-reference-library --pattern 'AiD-CAD-Reference-Library-v0.1.1.zip'
+gh release download v0.1.2 --repo mattward5500/aid-cad-reference-library --pattern 'AiD-CAD-Reference-Library-v0.1.2.zip'
 ```
 
-In Fusion, SOLIDWORKS or FreeCAD, use the app’s STEP import to view the geometry. Inspect component and body boundaries, units, and any reference-only hardware or keep-outs. Rebuild in a separate native design if you need parameter-driven edits. No Fusion, SOLIDWORKS or FreeCAD import/rebuild is marked verified in this release.
+Use your CAD app’s STEP import to view the geometry. Inspect component and body boundaries, units, and any reference-only hardware or keep-outs. Rebuild in a separate native design if you need parameter-driven edits. Import and native rebuilds in other CAD tools were not tested in this release.
 
 ## With a coding agent
 
