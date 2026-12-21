@@ -1,0 +1,1106 @@
+{
+  "schema_version": 1,
+  "id": "asymmetric-ergonomic-mouse",
+  "provenance": "original",
+  "source_revision": "c12186a31e60daa87344f0f8df4b1b75e31eeca0",
+  "source_entry_sha256": "0a29cbc8ae0c06346a76385642fbb44037b198f3e65f3113f9a27332469e77d0",
+  "source_build_sha256": "bed0d42be7c1a0aa59ea9bc3e75b7b68731b5f2d8a7630a1fec736a49c378d7b",
+  "source_validation": "validated_cad",
+  "target_cad_import": "not_tested",
+  "target_cad_native_rebuild": "not_tested",
+  "catalog_hardware_modeled": false,
+  "name": "Asymmetric ergonomic mouse",
+  "summary": "A right-hand mouse whose shell is lofted through eight driven YZ sections, with a palm hump (height, position, lean towards the thumb) and a thumb scoop (depth, position) driven on their own. The shell splits into a top shell, two buttons and a base, sized round cited internals: a PixArt PMW3360 sensor with its LM19-LSI lens 2.4 mm off the desk, two Omron D2F switches, an Alps EC10E encoder under a printed scroll wheel, and a Seeed XIAO nRF52840. Moving the hump and deepening the scoop leaves the wheel axis, sensor opening and PCB mounts where they are.",
+  "teaches": "Driving a freeform shell from sections whose points are parameter expressions: a Gaussian weight in each section's height moves the hump's peak between fixed section stations, another in the thumb-side point digs the scoop, and only the palm sections carry them. Also: hollowing a loft with an inner loft instead of a shell, trimming bosses, webs and posts to the inside skin by intersecting them with that inner loft so they follow any shape, splitting the skin into top, buttons and base with planes, and measuring surface quality (minimum radius, curvature combs, continuity, control net) instead of judging it by eye.",
+  "use_for": [
+    "electronics-enclosure",
+    "multi-part-printed-assembly",
+    "freeform-product-shell"
+  ],
+  "take_from_it": "Put shape parameters only in the sections they should move and keep every internal on fixed constants; trim anything that meets the skin against the inner loft so it follows the shape; check the fixed features by measuring them at the shape's extremes, not by looking.",
+  "related": [
+    "lofted-freeform-shell",
+    "handheld-console-graphite",
+    "usb-foot-pedal",
+    "screw-and-insert-bosses"
+  ],
+  "tags": [
+    "mouse",
+    "ergonomic",
+    "asymmetric",
+    "right hand",
+    "palm hump",
+    "thumb scoop",
+    "freeform",
+    "loft",
+    "surfacing",
+    "driven sections",
+    "split shell",
+    "buttons",
+    "scroll wheel",
+    "pmw3360",
+    "d2f",
+    "ec10e",
+    "xiao",
+    "nrf52840",
+    "fdm"
+  ],
+  "interfaces": [
+    "Base: sensor opening 22.5 x 17.5 mm at the origin, lens plane 2.4 mm above the desk; three PCB bosses with M2 inserts at (-30, 0), (42, +-13), PCB underside 9.8 mm; wheel bracket bore 3.2 mm at (24, 8, 17.9)",
+    "Top shell to base: three M2 x 6 from below into inserts at (-46, 0), (0, 26), (0, -24)",
+    "Buttons: each held at its back by a 1.6 mm tab under a top-shell boss with one M2 x 4 into an insert; a post 0.2 mm over its D2F plunger; 0.5 mm gap all round",
+    "Scroll wheel: 24 mm, 7 mm wide, axis at x 24, z 17.9; 3.5 mm shaft into the EC10E's 3.6 mm hollow shaft, 3 mm stub in the base bracket"
+  ],
+  "process": [
+    "fdm"
+  ],
+  "parameters": [
+    {
+      "name": "palm_peak_z",
+      "default": 38.0,
+      "min": 34.0,
+      "max": 44.0,
+      "unit": "mm",
+      "purpose": "Crown height at the palm crest.",
+      "source": "Proposed: a palm-filling mouse 34 to 44 mm high; checked at both ends"
+    },
+    {
+      "name": "palm_peak_x",
+      "default": -8.0,
+      "min": -24.0,
+      "max": 0.0,
+      "unit": "mm",
+      "purpose": "Where the palm crest sits along X.",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "heel_full_z",
+      "default": 2.2,
+      "min": 1.8,
+      "max": 3.0,
+      "unit": "",
+      "purpose": "How full the rear of the side profile is (2 is a plain ellipse).",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "heel_full_w",
+      "default": 2.0,
+      "min": 1.8,
+      "max": 3.0,
+      "unit": "",
+      "purpose": "How full the rear of the top outline is (2 is a plain ellipse).",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "palm_width",
+      "default": 70.0,
+      "min": 66.0,
+      "max": 72.0,
+      "unit": "mm",
+      "purpose": "Full width across the palm in the top view, at x = -11.",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "shoulder",
+      "default": 0.62,
+      "min": 0.6,
+      "max": 0.75,
+      "unit": "",
+      "purpose": "Shoulder fullness of each section.",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "hump_y",
+      "default": 1.5,
+      "min": 0.0,
+      "max": 8.0,
+      "unit": "mm",
+      "purpose": "Crown's lean towards the thumb.",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "scoop_d",
+      "default": 2.5,
+      "min": 1.0,
+      "max": 7.0,
+      "unit": "mm",
+      "purpose": "Thumb scoop depth.",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "scoop_x",
+      "default": -4.0,
+      "min": -16.0,
+      "max": 8.0,
+      "unit": "mm",
+      "purpose": "Thumb scoop's centre along X.",
+      "source": "Checked at both ends"
+    },
+    {
+      "name": "bgap",
+      "default": 0.5,
+      "min": 0.3,
+      "max": 0.8,
+      "unit": "mm",
+      "purpose": "Gap round each button.",
+      "source": "joinery-fit-test-plate flat row; Prusa: no single clearance, test"
+    },
+    {
+      "name": "open",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 1.0,
+      "unit": "",
+      "purpose": "Top and buttons lifted off, 0 closed to 1 clear.",
+      "source": "Checked closed and open"
+    }
+  ],
+  "checks": [
+    {
+      "case": {},
+      "body": "Top Shell",
+      "volume_mm3": 24935.308,
+      "bbox_min": [
+        -60.949,
+        -33.584,
+        4.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.002,
+        38.144
+      ],
+      "rel_tol": 0.001,
+      "note": "Defaults. Top Shell: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {},
+      "body": "Base",
+      "volume_mm3": 26803.638,
+      "bbox_min": [
+        -61.0,
+        -33.35,
+        -0.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.289,
+        20.9
+      ],
+      "rel_tol": 0.001,
+      "note": "Defaults. Base: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {},
+      "body": "Left Button",
+      "volume_mm3": 3212.666,
+      "bbox_min": [
+        -1.0,
+        0.25,
+        18.9
+      ],
+      "bbox_max": [
+        51.36,
+        32.497,
+        35.042
+      ],
+      "rel_tol": 0.001,
+      "note": "Defaults. Left Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {},
+      "body": "Right Button",
+      "volume_mm3": 2498.546,
+      "bbox_min": [
+        -1.0,
+        -28.889,
+        18.9
+      ],
+      "bbox_max": [
+        51.206,
+        -0.25,
+        34.834
+      ],
+      "rel_tol": 0.001,
+      "note": "Defaults. Right Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {},
+      "body": "Scroll Wheel",
+      "volume_mm3": 3257.537,
+      "bbox_min": [
+        12.0,
+        -10.0,
+        5.9
+      ],
+      "bbox_max": [
+        36.0,
+        7.5,
+        29.9
+      ],
+      "note": "Defaults. Scroll Wheel: worked by hand (rim 24 x 7 mm, 3 mm stub 4 mm long, 3.5 mm shaft 6.5 mm long); the same at every shape."
+    },
+    {
+      "case": {},
+      "body": "Ref PCB",
+      "volume_mm3": 3811.2,
+      "bbox_min": [
+        -34.0,
+        -17.0,
+        9.8
+      ],
+      "bbox_max": [
+        46.0,
+        17.0,
+        11.4
+      ],
+      "note": "Defaults. Ref PCB: worked by hand (80 x 34 x 1.6 mm less the 26 x 13 mm wheel slot); the same at every shape."
+    },
+    {
+      "case": {},
+      "body": "Ref Lens and Sensor",
+      "volume_mm3": 2625.15,
+      "bbox_min": [
+        -10.75,
+        -8.25,
+        2.4
+      ],
+      "bbox_max": [
+        10.75,
+        8.25,
+        9.8
+      ],
+      "note": "Defaults. Ref Lens and Sensor: worked by hand (21.5 x 16.5 mm from the lens plane at 2.4 mm to the PCB at 9.8 mm); the same at every shape."
+    },
+    {
+      "case": {},
+      "body": "Ref Switch Left",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        6.1,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        11.9,
+        18.7
+      ],
+      "note": "Defaults. Ref Switch Left: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {},
+      "body": "Ref Switch Right",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        -11.9,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        -6.1,
+        18.7
+      ],
+      "note": "Defaults. Ref Switch Right: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {},
+      "body": "Ref Encoder",
+      "volume_mm3": 782.57,
+      "bbox_min": [
+        18.0,
+        -12.0,
+        11.4
+      ],
+      "bbox_max": [
+        30.0,
+        -4.0,
+        20.4
+      ],
+      "note": "Defaults. Ref Encoder: worked by hand (12 x 8 x 9 mm less the 3.6 mm hollow shaft); the same at every shape."
+    },
+    {
+      "case": {},
+      "body": "Ref XIAO",
+      "volume_mm3": 1308.3,
+      "bbox_min": [
+        -33.0,
+        -8.9,
+        11.4
+      ],
+      "bbox_max": [
+        -12.0,
+        8.9,
+        14.9
+      ],
+      "note": "Defaults. Ref XIAO: worked by hand (21 x 17.8 x 3.5 mm); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Top Shell",
+      "volume_mm3": 27139.404,
+      "bbox_min": [
+        -61.0,
+        -33.629,
+        4.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.303,
+        44.001
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Top Shell: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Base",
+      "volume_mm3": 26618.202,
+      "bbox_min": [
+        -61.0,
+        -33.342,
+        -0.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.407,
+        20.9
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Base: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Left Button",
+      "volume_mm3": 3148.2,
+      "bbox_min": [
+        -1.0,
+        0.25,
+        18.9
+      ],
+      "bbox_max": [
+        51.36,
+        28.63,
+        35.248
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Left Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Right Button",
+      "volume_mm3": 2501.808,
+      "bbox_min": [
+        -1.0,
+        -28.909,
+        18.9
+      ],
+      "bbox_max": [
+        51.206,
+        -0.25,
+        34.879
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Right Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Scroll Wheel",
+      "volume_mm3": 3257.537,
+      "bbox_min": [
+        12.0,
+        -10.0,
+        5.9
+      ],
+      "bbox_max": [
+        36.0,
+        7.5,
+        29.9
+      ],
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Scroll Wheel: worked by hand (rim 24 x 7 mm, 3 mm stub 4 mm long, 3.5 mm shaft 6.5 mm long); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Ref PCB",
+      "volume_mm3": 3811.2,
+      "bbox_min": [
+        -34.0,
+        -17.0,
+        9.8
+      ],
+      "bbox_max": [
+        46.0,
+        17.0,
+        11.4
+      ],
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Ref PCB: worked by hand (80 x 34 x 1.6 mm less the 26 x 13 mm wheel slot); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Ref Lens and Sensor",
+      "volume_mm3": 2625.15,
+      "bbox_min": [
+        -10.75,
+        -8.25,
+        2.4
+      ],
+      "bbox_max": [
+        10.75,
+        8.25,
+        9.8
+      ],
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Ref Lens and Sensor: worked by hand (21.5 x 16.5 mm from the lens plane at 2.4 mm to the PCB at 9.8 mm); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Ref Switch Left",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        6.1,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        11.9,
+        18.7
+      ],
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Ref Switch Left: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Ref Switch Right",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        -11.9,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        -6.1,
+        18.7
+      ],
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Ref Switch Right: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Ref Encoder",
+      "volume_mm3": 782.57,
+      "bbox_min": [
+        18.0,
+        -12.0,
+        11.4
+      ],
+      "bbox_max": [
+        30.0,
+        -4.0,
+        20.4
+      ],
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Ref Encoder: worked by hand (12 x 8 x 9 mm less the 3.6 mm hollow shaft); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "44 mm",
+        "palm_peak_x": "-24 mm",
+        "hump_y": "8 mm",
+        "scoop_d": "7 mm",
+        "scoop_x": "8 mm"
+      },
+      "body": "Ref XIAO",
+      "volume_mm3": 1308.3,
+      "bbox_min": [
+        -33.0,
+        -8.9,
+        11.4
+      ],
+      "bbox_max": [
+        -12.0,
+        8.9,
+        14.9
+      ],
+      "note": "Hump 44 mm high moved back to -24 mm, crown 8 mm to the thumb, scoop 7 mm deep at +8 mm. Ref XIAO: worked by hand (21 x 17.8 x 3.5 mm); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Top Shell",
+      "volume_mm3": 23020.313,
+      "bbox_min": [
+        -60.867,
+        -33.544,
+        4.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.538,
+        34.711
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Top Shell: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Base",
+      "volume_mm3": 26856.308,
+      "bbox_min": [
+        -61.0,
+        -33.374,
+        -0.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.543,
+        20.9
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Base: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Left Button",
+      "volume_mm3": 3214.899,
+      "bbox_min": [
+        -1.0,
+        0.25,
+        18.9
+      ],
+      "bbox_max": [
+        51.36,
+        33.323,
+        34.709
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Left Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Right Button",
+      "volume_mm3": 2512.28,
+      "bbox_min": [
+        -1.0,
+        -28.815,
+        18.9
+      ],
+      "bbox_max": [
+        51.206,
+        -0.25,
+        34.562
+      ],
+      "rel_tol": 0.001,
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Right Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Scroll Wheel",
+      "volume_mm3": 3257.537,
+      "bbox_min": [
+        12.0,
+        -10.0,
+        5.9
+      ],
+      "bbox_max": [
+        36.0,
+        7.5,
+        29.9
+      ],
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Scroll Wheel: worked by hand (rim 24 x 7 mm, 3 mm stub 4 mm long, 3.5 mm shaft 6.5 mm long); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Ref PCB",
+      "volume_mm3": 3811.2,
+      "bbox_min": [
+        -34.0,
+        -17.0,
+        9.8
+      ],
+      "bbox_max": [
+        46.0,
+        17.0,
+        11.4
+      ],
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Ref PCB: worked by hand (80 x 34 x 1.6 mm less the 26 x 13 mm wheel slot); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Ref Lens and Sensor",
+      "volume_mm3": 2625.15,
+      "bbox_min": [
+        -10.75,
+        -8.25,
+        2.4
+      ],
+      "bbox_max": [
+        10.75,
+        8.25,
+        9.8
+      ],
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Ref Lens and Sensor: worked by hand (21.5 x 16.5 mm from the lens plane at 2.4 mm to the PCB at 9.8 mm); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Ref Switch Left",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        6.1,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        11.9,
+        18.7
+      ],
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Ref Switch Left: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Ref Switch Right",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        -11.9,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        -6.1,
+        18.7
+      ],
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Ref Switch Right: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Ref Encoder",
+      "volume_mm3": 782.57,
+      "bbox_min": [
+        18.0,
+        -12.0,
+        11.4
+      ],
+      "bbox_max": [
+        30.0,
+        -4.0,
+        20.4
+      ],
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Ref Encoder: worked by hand (12 x 8 x 9 mm less the 3.6 mm hollow shaft); the same at every shape."
+    },
+    {
+      "case": {
+        "palm_peak_z": "34 mm",
+        "palm_peak_x": "0 mm",
+        "hump_y": "0 mm",
+        "scoop_d": "1 mm",
+        "scoop_x": "-16 mm"
+      },
+      "body": "Ref XIAO",
+      "volume_mm3": 1308.3,
+      "bbox_min": [
+        -33.0,
+        -8.9,
+        11.4
+      ],
+      "bbox_max": [
+        -12.0,
+        8.9,
+        14.9
+      ],
+      "note": "Hump 34 mm high at 0, crown centred, scoop 1 mm at -16 mm. Ref XIAO: worked by hand (21 x 17.8 x 3.5 mm); the same at every shape."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Top Shell",
+      "volume_mm3": 24935.308,
+      "bbox_min": [
+        -60.949,
+        -33.584,
+        52.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.002,
+        86.144
+      ],
+      "rel_tol": 0.001,
+      "note": "Top and buttons lifted clear. Top Shell: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Base",
+      "volume_mm3": 26803.638,
+      "bbox_min": [
+        -61.0,
+        -33.35,
+        -0.0
+      ],
+      "bbox_max": [
+        57.0,
+        37.289,
+        20.9
+      ],
+      "rel_tol": 0.001,
+      "note": "Top and buttons lifted clear. Base: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Left Button",
+      "volume_mm3": 3212.666,
+      "bbox_min": [
+        -1.0,
+        0.25,
+        66.9
+      ],
+      "bbox_max": [
+        51.36,
+        32.497,
+        83.042
+      ],
+      "rel_tol": 0.001,
+      "note": "Top and buttons lifted clear. Left Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Right Button",
+      "volume_mm3": 2498.546,
+      "bbox_min": [
+        -1.0,
+        -28.889,
+        66.9
+      ],
+      "bbox_max": [
+        51.206,
+        -0.25,
+        82.834
+      ],
+      "rel_tol": 0.001,
+      "note": "Top and buttons lifted clear. Right Button: reviewed build (a lofted freeform body has no closed-form volume); the fixed-internals test in the README covers what must not move."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Scroll Wheel",
+      "volume_mm3": 3257.537,
+      "bbox_min": [
+        12.0,
+        -10.0,
+        5.9
+      ],
+      "bbox_max": [
+        36.0,
+        7.5,
+        29.9
+      ],
+      "note": "Top and buttons lifted clear. Scroll Wheel: worked by hand (rim 24 x 7 mm, 3 mm stub 4 mm long, 3.5 mm shaft 6.5 mm long); the same at every shape."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Ref PCB",
+      "volume_mm3": 3811.2,
+      "bbox_min": [
+        -34.0,
+        -17.0,
+        9.8
+      ],
+      "bbox_max": [
+        46.0,
+        17.0,
+        11.4
+      ],
+      "note": "Top and buttons lifted clear. Ref PCB: worked by hand (80 x 34 x 1.6 mm less the 26 x 13 mm wheel slot); the same at every shape."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Ref Lens and Sensor",
+      "volume_mm3": 2625.15,
+      "bbox_min": [
+        -10.75,
+        -8.25,
+        2.4
+      ],
+      "bbox_max": [
+        10.75,
+        8.25,
+        9.8
+      ],
+      "note": "Top and buttons lifted clear. Ref Lens and Sensor: worked by hand (21.5 x 16.5 mm from the lens plane at 2.4 mm to the PCB at 9.8 mm); the same at every shape."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Ref Switch Left",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        6.1,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        11.9,
+        18.7
+      ],
+      "note": "Top and buttons lifted clear. Ref Switch Left: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Ref Switch Right",
+      "volume_mm3": 484.168,
+      "bbox_min": [
+        30.6,
+        -11.9,
+        11.4
+      ],
+      "bbox_max": [
+        43.4,
+        -6.1,
+        18.7
+      ],
+      "note": "Top and buttons lifted clear. Ref Switch Right: worked by hand (D2F body plus a 1.6 mm plunger 0.8 mm proud); the same at every shape."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Ref Encoder",
+      "volume_mm3": 782.57,
+      "bbox_min": [
+        18.0,
+        -12.0,
+        11.4
+      ],
+      "bbox_max": [
+        30.0,
+        -4.0,
+        20.4
+      ],
+      "note": "Top and buttons lifted clear. Ref Encoder: worked by hand (12 x 8 x 9 mm less the 3.6 mm hollow shaft); the same at every shape."
+    },
+    {
+      "case": {
+        "open": "1"
+      },
+      "body": "Ref XIAO",
+      "volume_mm3": 1308.3,
+      "bbox_min": [
+        -33.0,
+        -8.9,
+        11.4
+      ],
+      "bbox_max": [
+        -12.0,
+        8.9,
+        14.9
+      ],
+      "note": "Top and buttons lifted clear. Ref XIAO: worked by hand (21 x 17.8 x 3.5 mm); the same at every shape."
+    }
+  ],
+  "hardware": [
+    {
+      "part": "pixart-pmw3360-lm19-lsi",
+      "quantity": 1,
+      "role": "Sensor and lens, through the base opening"
+    },
+    {
+      "part": "omron-d2f-01f",
+      "quantity": 2,
+      "role": "Left and right button switches"
+    },
+    {
+      "part": "alps-ec10e-encoder",
+      "quantity": 1,
+      "role": "Scroll wheel encoder"
+    },
+    {
+      "part": "seeed-xiao-nrf52840",
+      "quantity": 1,
+      "role": "Controller"
+    },
+    {
+      "part": "m2x4-socket-head-screw",
+      "quantity": 5,
+      "role": "3 hold the PCB, 2 hold the button tabs"
+    },
+    {
+      "part": "m2x6-socket-head-screw",
+      "quantity": 3,
+      "role": "Base to top shell, from below"
+    },
+    {
+      "part": "m2x3-heat-set-insert",
+      "quantity": 8,
+      "role": "3 PCB bosses, 2 button bosses, 3 shell bosses"
+    }
+  ],
+  "sources": [
+    "PixArt PMW3360DM-T2QU datasheet v1.30, Table 3: lens reference plane to tracking surface 2.2 min, 2.4 typical, 2.6 max mm (copy at https://payda.krakow.pl/mpattachment/file/download/id/395)",
+    "Omron D2F datasheet (https://www.farnell.com/datasheets/659393.pdf): body 12.8 x 6.5 x 5.8 mm, operating position 5.5 +-0.3 mm, pretravel 0.5 max, overtravel 0.25 min, 0.74 N",
+    "Alps Alpine EC10E1220505 (https://hken.rs-online.com/web/p/mechanical-rotary-encoders/1726281): 12 ppr, 3.6 mm hollow shaft",
+    "Seeed Studio XIAO nRF52840 (https://wiki.seeedstudio.com/XIAO_BLE/): 21 x 17.8 mm",
+    "Assumed and to check before printing: the LM19-LSI envelope (21.5 x 16.5 mm) and its 7.4 mm stack to the PCB, the D2F plunger top (7.3 mm above the PCB), the EC10E envelope (12 x 8 x 9 mm) and its axis height (6.5 mm), the XIAO's height (3.5 mm)",
+    "Shape: original; a vertical-grip reference was used only as a cue that hand posture drives the form, nothing was copied",
+    "Prusa Knowledge Base, Modeling with 3D printing in mind (https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135): no universal clearance, it depends on size, orientation, interlocking geometry, calibration, settings and material; start movable parts at 0.3 mm or more; make test prints before calling a fit final",
+    "Untested: grip, button feel, wheel and sensor tracking; the fit log in print_record is blank until printed"
+  ],
+  "print_tested": null,
+  "feature_sequence_source_notes": "README.md",
+  "assets": {
+    "step": {
+      "path": "asymmetric-ergonomic-mouse.step",
+      "bytes": 2136757,
+      "sha256": "881cf65388195d09722120f275091315843b3a5156b4b44c4f99c6d3013b5f86",
+      "verification": "exported_and_file_structure_checked"
+    },
+    "3mf": {
+      "path": "asymmetric-ergonomic-mouse.3mf",
+      "bytes": 1208784,
+      "sha256": "39b0f5b95bcf78c2bc82152ef7865d7ac623e980f18b8620282d11b7a363774e",
+      "verification": "exported_and_file_structure_checked"
+    },
+    "preview": {
+      "path": "preview.png",
+      "sha256": "8dd66f5f4bd309cb88a2869587409dcf480b27a9dca779c951d651dea29fecee",
+      "bytes": 486414
+    },
+    "notes": {
+      "path": "README.md"
+    }
+  },
+  "export_notes": []
+}

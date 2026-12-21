@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "id": "mug-with-swept-handle",
+  "provenance": "original",
+  "source_revision": "c12186a31e60daa87344f0f8df4b1b75e31eeca0",
+  "source_entry_sha256": "cefed943258268c429cfc85ccfa54dcccd553614076b4310e9445228de4809c1",
+  "source_build_sha256": "d56d5187778313546fea8f53004d9fb70100a16c2b3850d8fe64e0c13a5f48e2",
+  "source_validation": "validated_cad",
+  "target_cad_import": "not_tested",
+  "target_cad_native_rebuild": "not_tested",
+  "catalog_hardware_modeled": false,
+  "name": "Mug with swept handle",
+  "summary": "A mug: a body revolved from a half-section with a rounded foot and a full-round lip, and an elliptical handle swept along a straight-spline-straight path, joined and blended into the body with a fillet that rebuilds at every diameter from 70 to 95 mm.",
+  "teaches": "A swept handle blended into a revolved body so the blend survives a diameter change: build with the handle's side of the wall at X = 0 (the body's axis at -R through a revolve axis given by expressions) so the handle and both blend edges never move, pick each blend edge at a point that lies on it at every diameter (the top of the joint on the mid-plane), then move the finished part +R; tangent straight runs at the path's ends so the section starts square to the wall.",
+  "use_for": [
+    "freeform-product-shell",
+    "replacement-part"
+  ],
+  "take_from_it": "Anchor a feature that needs edge picks (a fillet, a chamfer) where the picked edges don't move when parameters change, and move the result into place afterwards; start and end a sweep path with straight runs tangent to its spline so the profile sketch can sit square to the path; bury the path's ends in the wall, short of the inside, so the join overlaps and nothing reaches the cavity.",
+  "related": [
+    "ergonomic-tool-handle",
+    "spline-profile-bottle-with-cap",
+    "lofted-freeform-shell"
+  ],
+  "tags": [
+    "mug",
+    "cup",
+    "handle",
+    "sweep",
+    "spline",
+    "blend",
+    "fillet",
+    "revolve",
+    "lip",
+    "drinkware",
+    "fdm"
+  ],
+  "interfaces": [
+    "Handle to body: the path's straight runs start 2 mm inside the 3.5 mm wall at 27 and 77 mm, so the handle's ends stay buried in the wall; each joint blended with r_blend"
+  ],
+  "process": [
+    "fdm"
+  ],
+  "parameters": [
+    {
+      "name": "dia",
+      "default": 82,
+      "min": 70,
+      "max": 95,
+      "unit": "mm",
+      "purpose": "Body outside diameter; the handle and its blends stay as they are",
+      "source": "Proposed default"
+    },
+    {
+      "name": "r_blend",
+      "default": 3,
+      "min": 2,
+      "max": 4,
+      "unit": "mm",
+      "purpose": "Blend radius at both handle joints",
+      "source": "Proposed default"
+    }
+  ],
+  "checks": [
+    {
+      "case": {},
+      "body": "Contents",
+      "volume_mm3": 391434.694,
+      "bbox_min": [
+        -37.5,
+        -37.5,
+        6
+      ],
+      "bbox_max": [
+        37.5,
+        37.5,
+        95
+      ],
+      "note": "Hand: Pappus, a cylinder of the inside radius over H - base_t less the inside corner round (r^2(1 - pi/4) at r(10 - 3 pi)/(12 - 3 pi) from the corner)"
+    },
+    {
+      "case": {},
+      "body": "Mug",
+      "volume_mm3": 119581.871,
+      "bbox_min": [
+        -41.0,
+        -41.0,
+        0.0
+      ],
+      "bbox_max": [
+        81.5,
+        41.0,
+        96.75
+      ],
+      "note": "Reviewed build: the swept handle and its blends. fit.py checks the rest by hand at 33 settings: with the handle's join suppressed the body matches its Pappus value exactly, and the handle adds 8930 to 9099 mm^3 at every diameter",
+      "rel_tol": 0.001
+    },
+    {
+      "case": {
+        "dia": "70 mm"
+      },
+      "body": "Contents",
+      "volume_mm3": 275970.822,
+      "bbox_min": [
+        -31.5,
+        -31.5,
+        6
+      ],
+      "bbox_max": [
+        31.5,
+        31.5,
+        95
+      ],
+      "note": "Hand: Pappus, a cylinder of the inside radius over H - base_t less the inside corner round (r^2(1 - pi/4) at r(10 - 3 pi)/(12 - 3 pi) from the corner)"
+    },
+    {
+      "case": {
+        "dia": "70 mm"
+      },
+      "body": "Mug",
+      "volume_mm3": 98899.742,
+      "bbox_min": [
+        -35.0,
+        -35.0,
+        0.0
+      ],
+      "bbox_max": [
+        75.5,
+        35.0,
+        96.75
+      ],
+      "note": "Reviewed build: the swept handle and its blends. fit.py checks the rest by hand at 33 settings: with the handle's join suppressed the body matches its Pappus value exactly, and the handle adds 8930 to 9099 mm^3 at every diameter",
+      "rel_tol": 0.001
+    },
+    {
+      "case": {
+        "dia": "95 mm"
+      },
+      "body": "Contents",
+      "volume_mm3": 539238.198,
+      "bbox_min": [
+        -44.0,
+        -44.0,
+        6
+      ],
+      "bbox_max": [
+        44.0,
+        44.0,
+        95
+      ],
+      "note": "Hand: Pappus, a cylinder of the inside radius over H - base_t less the inside corner round (r^2(1 - pi/4) at r(10 - 3 pi)/(12 - 3 pi) from the corner)"
+    },
+    {
+      "case": {
+        "dia": "95 mm"
+      },
+      "body": "Mug",
+      "volume_mm3": 143519.107,
+      "bbox_min": [
+        -47.5,
+        -47.5,
+        0.0
+      ],
+      "bbox_max": [
+        88.0,
+        47.5,
+        96.75
+      ],
+      "note": "Reviewed build: the swept handle and its blends. fit.py checks the rest by hand at 33 settings: with the handle's join suppressed the body matches its Pappus value exactly, and the handle adds 8930 to 9099 mm^3 at every diameter",
+      "rel_tol": 0.001
+    },
+    {
+      "case": {
+        "r_blend": "2 mm"
+      },
+      "body": "Contents",
+      "volume_mm3": 391434.694,
+      "bbox_min": [
+        -37.5,
+        -37.5,
+        6
+      ],
+      "bbox_max": [
+        37.5,
+        37.5,
+        95
+      ],
+      "note": "Hand: Pappus, a cylinder of the inside radius over H - base_t less the inside corner round (r^2(1 - pi/4) at r(10 - 3 pi)/(12 - 3 pi) from the corner)"
+    },
+    {
+      "case": {
+        "r_blend": "2 mm"
+      },
+      "body": "Mug",
+      "volume_mm3": 119514.696,
+      "bbox_min": [
+        -41.0,
+        -41.0,
+        0.0
+      ],
+      "bbox_max": [
+        81.5,
+        41.0,
+        96.75
+      ],
+      "note": "Reviewed build: the swept handle and its blends. fit.py checks the rest by hand at 33 settings: with the handle's join suppressed the body matches its Pappus value exactly, and the handle adds 8930 to 9099 mm^3 at every diameter",
+      "rel_tol": 0.001
+    },
+    {
+      "case": {
+        "r_blend": "4 mm"
+      },
+      "body": "Contents",
+      "volume_mm3": 391434.694,
+      "bbox_min": [
+        -37.5,
+        -37.5,
+        6
+      ],
+      "bbox_max": [
+        37.5,
+        37.5,
+        95
+      ],
+      "note": "Hand: Pappus, a cylinder of the inside radius over H - base_t less the inside corner round (r^2(1 - pi/4) at r(10 - 3 pi)/(12 - 3 pi) from the corner)"
+    },
+    {
+      "case": {
+        "r_blend": "4 mm"
+      },
+      "body": "Mug",
+      "volume_mm3": 119678.421,
+      "bbox_min": [
+        -41.0,
+        -41.0,
+        0.0
+      ],
+      "bbox_max": [
+        81.5,
+        41.0,
+        96.75
+      ],
+      "note": "Reviewed build: the swept handle and its blends. fit.py checks the rest by hand at 33 settings: with the handle's join suppressed the body matches its Pappus value exactly, and the handle adds 8930 to 9099 mm^3 at every diameter",
+      "rel_tol": 0.001
+    },
+    {
+      "case": {
+        "dia": "70 mm",
+        "r_blend": "4 mm"
+      },
+      "body": "Contents",
+      "volume_mm3": 275970.822,
+      "bbox_min": [
+        -31.5,
+        -31.5,
+        6
+      ],
+      "bbox_max": [
+        31.5,
+        31.5,
+        95
+      ],
+      "note": "Hand: Pappus, a cylinder of the inside radius over H - base_t less the inside corner round (r^2(1 - pi/4) at r(10 - 3 pi)/(12 - 3 pi) from the corner)"
+    },
+    {
+      "case": {
+        "dia": "70 mm",
+        "r_blend": "4 mm"
+      },
+      "body": "Mug",
+      "volume_mm3": 98992.947,
+      "bbox_min": [
+        -35.0,
+        -35.0,
+        0.0
+      ],
+      "bbox_max": [
+        75.5,
+        35.0,
+        96.75
+      ],
+      "note": "Reviewed build: the swept handle and its blends. fit.py checks the rest by hand at 33 settings: with the handle's join suppressed the body matches its Pappus value exactly, and the handle adds 8930 to 9099 mm^3 at every diameter",
+      "rel_tol": 0.001
+    }
+  ],
+  "hardware": [],
+  "sources": [
+    "No hardware and no supplier dimensions. The body section, handle path and section, and every size were set for this entry and are original",
+    "Untested: how the printed handle carries a full mug, heat, and food safety; the blends are checked for rebuilding and size in CAD only"
+  ],
+  "print_tested": null,
+  "feature_sequence_source_notes": "README.md",
+  "assets": {
+    "step": {
+      "path": "mug-with-swept-handle.step",
+      "bytes": 923096,
+      "sha256": "15644268f1cd1d2db59bbaf1e4040b6d518856f517f7061878a635fc93a849c4",
+      "verification": "exported_and_file_structure_checked"
+    },
+    "3mf": {
+      "path": "mug-with-swept-handle.3mf",
+      "bytes": 1044600,
+      "sha256": "6bdd6556da2508151b021a6f24cd77f4683647b28482fd0f70295ab6c0d24a22",
+      "verification": "exported_and_file_structure_checked"
+    },
+    "preview": {
+      "path": "preview.png",
+      "sha256": "92cec03053a8dd7eb0d17ff25e5aed488015794308ffeb3a5dcd017f4a0032dd",
+      "bytes": 522892
+    },
+    "notes": {
+      "path": "README.md"
+    }
+  },
+  "export_notes": []
+}

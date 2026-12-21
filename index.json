@@ -1,0 +1,3707 @@
+{
+  "schema_version": 1,
+  "source_revision": "c12186a31e60daa87344f0f8df4b1b75e31eeca0",
+  "exported_at_utc": "2026-12-21T22:35:25+00:00",
+  "counts": {
+    "step": 100,
+    "3mf": 100,
+    "preview": 100,
+    "notes": 100
+  },
+  "entries": [
+    {
+      "id": "a3-desktop-pen-plotter",
+      "name": "A3 desktop pen plotter",
+      "summary": "A two-axis pen plotter for A3 paper built from three motorized-camera-slider axes: two Y axes (2020 extrusion, MGN12 rail, NEMA 17 and GT2 pulley under a motor mount at the rear, 608 idler at the front) joined by two cross beams and four printed corner brackets, a gantry of two printed carriages carrying the X extrusion and rail with the X motor standing on a printed box and the X idler on the right carriage, a pen carriage whose HS-311 servo lifts a sliding pen holder, and a cable drag chain from the table to the gantry. 19 printed parts, M3 throughout.",
+      "teaches": "Making a machine parametric in one size while its interfaces stay put: the drawing width Wd sets the X extrusion, rail and belt and the cross beams, and moves the right-hand Y axis, carriage, idler and brackets as rigid copies; the left Y axis, both motor mounts, the X Motor Mount and every pen-head part are built from the left side and the pen's axis and never change. Also: building every moving or mirrored part at one reference pose, setting its print face there, then moving it by parameter expressions; a pen lift that rests the pen on the paper by its weight and lifts it by a servo-driven pin under a collar, sized by asin of the lift; and checking all four corners of travel at both ends of the width range.",
+      "tags": [
+        "pen plotter",
+        "plotter",
+        "drawing machine",
+        "a3",
+        "xy gantry",
+        "cartesian",
+        "2020 extrusion",
+        "mgn12",
+        "linear rail",
+        "gt2 belt",
+        "nema 17",
+        "stepper",
+        "608 bearing",
+        "idler",
+        "belt clamp",
+        "servo",
+        "hs-311",
+        "pen lift",
+        "drag chain",
+        "cable routing",
+        "corner bracket",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/a3-desktop-pen-plotter/reference.json",
+      "assets": {
+        "step": "models/a3-desktop-pen-plotter/a3-desktop-pen-plotter.step",
+        "3mf": "models/a3-desktop-pen-plotter/a3-desktop-pen-plotter.3mf",
+        "preview": "models/a3-desktop-pen-plotter/preview.png",
+        "notes": "models/a3-desktop-pen-plotter/README.md"
+      }
+    },
+    {
+      "id": "adjustable-friction-hinge",
+      "name": "Adjustable friction hinge",
+      "summary": "A stand-style hinge that holds any angle from 45 to 180 degrees: Leaf A's two cheeks clasp Leaf B's knuckle on a 4 mm shoulder screw, a stack of disc springs under the screw's head presses them together, and a Thumb Nut on the screw's M3 thread sets the friction.",
+      "teaches": "Keeping a hinge's pivot and stops fixed while its width and spring stack change: the shoulder screw's 20 mm shoulder ends flush with the top cheek, so the knuckle stack is 20 mm less the springs' free height and the cheeks take up the difference; the stops are a web on Leaf A whose faces are the planes Leaf B's faces reach at 45 and 180 degrees, cut as an annulus less a wedge between those planes.",
+      "tags": [
+        "friction hinge",
+        "torque hinge",
+        "stand hinge",
+        "hinge",
+        "disc spring",
+        "belleville washer",
+        "shoulder screw",
+        "thumb nut",
+        "adjustable",
+        "stop",
+        "mechanism",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "device-stand",
+        "multi-part-printed-assembly",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/adjustable-friction-hinge/reference.json",
+      "assets": {
+        "step": "models/adjustable-friction-hinge/adjustable-friction-hinge.step",
+        "3mf": "models/adjustable-friction-hinge/adjustable-friction-hinge.3mf",
+        "preview": "models/adjustable-friction-hinge/preview.png",
+        "notes": "models/adjustable-friction-hinge/README.md"
+      }
+    },
+    {
+      "id": "arca-quick-release-plate",
+      "name": "Arca quick-release plate",
+      "summary": "An Arca-Swiss-type dovetail camera plate and a screw clamp: the plate's section is the published profile (38.1 mm across, 45 degree bevels), the clamp's fixed jaw and Moving Jaw hook over the bevels and a 1/4-20 screw into a captive nut pulls them tight, and two M3 safety stops under the plate's ends catch on the clamp's ends.",
+      "teaches": "Building a standard interface from its published profile so it mates with other makers' parts: the plate is one section extruded to length and the jaws' 45 degree faces are the same lines as the plate's bevels, offset by nothing, with clearance only on the straight faces beside them; the plate's length is free while the profile, the jaws' engagement and the clamp stay fixed. Also: safety stops as screw heads standing below the plate's ends that catch on the clamp's end faces, and captive hex nuts in drop-in pockets.",
+      "tags": [
+        "arca swiss",
+        "arca-swiss",
+        "quick release",
+        "dovetail",
+        "camera plate",
+        "tripod",
+        "clamp",
+        "1/4-20",
+        "captive nut",
+        "safety stop",
+        "photography",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "device-stand",
+        "multi-part-printed-assembly",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/arca-quick-release-plate/reference.json",
+      "assets": {
+        "step": "models/arca-quick-release-plate/arca-quick-release-plate.step",
+        "3mf": "models/arca-quick-release-plate/arca-quick-release-plate.3mf",
+        "preview": "models/arca-quick-release-plate/preview.png",
+        "notes": "models/arca-quick-release-plate/README.md"
+      }
+    },
+    {
+      "id": "arduino-uno-bumper",
+      "name": "Arduino UNO R3 bumper",
+      "summary": "A printed bumper tray for an Arduino UNO R3: a floor, a wall round the board and four standoffs at its mounting holes, three with M3 heat-set inserts. Open-topped notches in the end wall let the USB-B and DC jack run out past the edge.",
+      "teaches": "Placing a board from its maker's drawing: hole positions taken from the drawing's own dimensions, connector openings sized from the drawing plus a clearance that covers what the drawing doesn't dimension, and a screw left out where its head would land on a part.",
+      "tags": [
+        "arduino",
+        "arduino uno",
+        "uno r3",
+        "a000066",
+        "bumper",
+        "board tray",
+        "standoffs",
+        "heat-set insert",
+        "m3",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/arduino-uno-bumper/reference.json",
+      "assets": {
+        "step": "models/arduino-uno-bumper/arduino-uno-bumper.step",
+        "3mf": "models/arduino-uno-bumper/arduino-uno-bumper.3mf",
+        "preview": "models/arduino-uno-bumper/preview.png",
+        "notes": "models/arduino-uno-bumper/README.md"
+      }
+    },
+    {
+      "id": "asymmetric-ergonomic-mouse",
+      "name": "Asymmetric ergonomic mouse",
+      "summary": "A right-hand mouse whose shell is lofted through eight driven YZ sections, with a palm hump (height, position, lean towards the thumb) and a thumb scoop (depth, position) driven on their own. The shell splits into a top shell, two buttons and a base, sized round cited internals: a PixArt PMW3360 sensor with its LM19-LSI lens 2.4 mm off the desk, two Omron D2F switches, an Alps EC10E encoder under a printed scroll wheel, and a Seeed XIAO nRF52840. Moving the hump and deepening the scoop leaves the wheel axis, sensor opening and PCB mounts where they are.",
+      "teaches": "Driving a freeform shell from sections whose points are parameter expressions: a Gaussian weight in each section's height moves the hump's peak between fixed section stations, another in the thumb-side point digs the scoop, and only the palm sections carry them. Also: hollowing a loft with an inner loft instead of a shell, trimming bosses, webs and posts to the inside skin by intersecting them with that inner loft so they follow any shape, splitting the skin into top, buttons and base with planes, and measuring surface quality (minimum radius, curvature combs, continuity, control net) instead of judging it by eye.",
+      "tags": [
+        "mouse",
+        "ergonomic",
+        "asymmetric",
+        "right hand",
+        "palm hump",
+        "thumb scoop",
+        "freeform",
+        "loft",
+        "surfacing",
+        "driven sections",
+        "split shell",
+        "buttons",
+        "scroll wheel",
+        "pmw3360",
+        "d2f",
+        "ec10e",
+        "xiao",
+        "nrf52840",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "freeform-product-shell"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/asymmetric-ergonomic-mouse/reference.json",
+      "assets": {
+        "step": "models/asymmetric-ergonomic-mouse/asymmetric-ergonomic-mouse.step",
+        "3mf": "models/asymmetric-ergonomic-mouse/asymmetric-ergonomic-mouse.3mf",
+        "preview": "models/asymmetric-ergonomic-mouse/preview.png",
+        "notes": "models/asymmetric-ergonomic-mouse/README.md"
+      }
+    },
+    {
+      "id": "bayonet-twist-lock-mount",
+      "name": "Bayonet twist-lock mount",
+      "summary": "A quick-release bayonet mount: a square receiver plate, screwed to a panel from behind into four heat-set inserts, with a lip, lug notches, an undercut groove, stop blocks and a printed detent tongue; and an adapter (flange, spigot and 2 to 4 ramped lugs) that drops in through the notches and turns by lock_ang until its lugs meet the stops under the lip and the detent dome clicks into the flange.",
+      "teaches": "Rotary engagement: lugs that pass axially through notches, then turn under a lip to hold axially, with a ramp on each lug's leading top edge to draw it under, stops that set the lock angle, and a detent that holds it. Every angular feature (notches, stops, the detent and its holes) is set from the lug frame, so the lug count and diameter can change while the lock angle, the clamp gap and the detent position stay put.",
+      "tags": [
+        "bayonet",
+        "twist lock",
+        "quarter turn",
+        "quick release",
+        "mount",
+        "lugs",
+        "ramp",
+        "detent",
+        "cantilever",
+        "stop",
+        "circular pattern",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "wall-mount",
+        "device-stand"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/bayonet-twist-lock-mount/reference.json",
+      "assets": {
+        "step": "models/bayonet-twist-lock-mount/bayonet-twist-lock-mount.step",
+        "3mf": "models/bayonet-twist-lock-mount/bayonet-twist-lock-mount.3mf",
+        "preview": "models/bayonet-twist-lock-mount/preview.png",
+        "notes": "models/bayonet-twist-lock-mount/README.md"
+      }
+    },
+    {
+      "id": "bearing-pillow-block",
+      "name": "Bearing pillow block",
+      "summary": "A one-piece printed pillow block that holds a 608 ball bearing (8 x 22 x 7 mm) on a press fit, screwed down with two M3 socket head screws into heat-set inserts.",
+      "teaches": "A bearing seat as one counterbored hole: the counterbore is the outer ring plus a press-fit clearance and exactly as deep as the bearing, the through hole is a shoulder sized between the inner ring's outside diameter and the datasheet's housing shoulder maximum.",
+      "tags": [
+        "pillow block",
+        "bearing housing",
+        "608",
+        "skateboard bearing",
+        "ball bearing",
+        "press fit",
+        "shaft support",
+        "8 mm shaft",
+        "m3",
+        "heat-set insert",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/bearing-pillow-block/reference.json",
+      "assets": {
+        "step": "models/bearing-pillow-block/bearing-pillow-block.step",
+        "3mf": "models/bearing-pillow-block/bearing-pillow-block.3mf",
+        "preview": "models/bearing-pillow-block/preview.png",
+        "notes": "models/bearing-pillow-block/README.md"
+      }
+    },
+    {
+      "id": "benchtop-electronics-dock",
+      "name": "Benchtop electronics dock (bent aluminium)",
+      "summary": "A benchtop dock for an Arduino UNO R3: a bent 0.080 in 5052-H32 aluminium chassis (floor, two walls, two inward lips, one contour flange with its flat pattern), a printed faceplate, a printed PCB sled with the board's standoffs, and a printed rear connector panel with cut-outs for the USB-B and DC jack. The sled and rear panel slide out of the back together.",
+      "teaches": "Two datums in one assembly: the chassis is built from its inner width, and everything the board touches (standoffs, the sled's bars, the port cut-outs, the panel screws) from the board's centre line and rear edge, so the chassis can be made wider or narrower without moving a port relative to the board. Bent sheet comes from a sheet metal rule (thickness, inside radius, K-factor) with the shop's bend rules checked on the flat pattern, and printed parts keep off the inside of every bend.",
+      "tags": [
+        "dock",
+        "enclosure",
+        "chassis",
+        "sheet metal",
+        "aluminium",
+        "aluminum",
+        "5052",
+        "bend",
+        "flat pattern",
+        "dxf",
+        "contour flange",
+        "faceplate",
+        "pcb sled",
+        "rear panel",
+        "arduino",
+        "uno",
+        "usb-b",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/benchtop-electronics-dock/reference.json",
+      "assets": {
+        "step": "models/benchtop-electronics-dock/benchtop-electronics-dock.step",
+        "3mf": "models/benchtop-electronics-dock/benchtop-electronics-dock.3mf",
+        "preview": "models/benchtop-electronics-dock/preview.png",
+        "notes": "models/benchtop-electronics-dock/README.md"
+      }
+    },
+    {
+      "id": "bonded-scarf-splice",
+      "name": "Bonded scarf splice",
+      "summary": "A long printed box shell made as two sections and glued for good at a scarf: every wall's end is cut on a 1 in 4 slope through its thickness, Section A keeping the inside and Section B the outside, with a 0.15 mm glue line on the slopes. Keys on Section A ride between rails in Section B and land on a stop, so the sections line up and hold the glue line while it cures.",
+      "teaches": "Making a permanent splice in a printed shell too long for the bed: a scarf through each wall's thickness, blunted to a land so it prints; a glue gap made by holding one section back along the axis by glue_gap * sqrt(k^2 + 1), so the glue line stays the same thickness at any slope; and registration (keys, rails and a stop) kept off the glue faces.",
+      "tags": [
+        "joinery",
+        "joint",
+        "scarf",
+        "scarf joint",
+        "splice",
+        "bonded",
+        "glue",
+        "adhesive",
+        "epoxy",
+        "glue line",
+        "bond line",
+        "glue relief",
+        "registration",
+        "key",
+        "stop",
+        "long part",
+        "too big for the bed",
+        "sectioned print",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/bonded-scarf-splice/reference.json",
+      "assets": {
+        "step": "models/bonded-scarf-splice/bonded-scarf-splice.step",
+        "3mf": "models/bonded-scarf-splice/bonded-scarf-splice.3mf",
+        "preview": "models/bonded-scarf-splice/preview.png",
+        "notes": "models/bonded-scarf-splice/README.md"
+      }
+    },
+    {
+      "id": "box-with-lift-off-lid",
+      "name": "Box with lift-off lid",
+      "summary": "A rounded rectangular box shelled open at the top and a lid whose inner lip drops into the opening with a set clearance and a chamfered lead-in.",
+      "teaches": "Deriving every mating outline from one wall section: the lip's corners and faces are offsets of the outer outline by wall + fit_gap and lip_t, so the fit stays even all round at any size, radius or clearance.",
+      "tags": [
+        "box",
+        "lid",
+        "lip",
+        "shell",
+        "clearance",
+        "slip fit",
+        "lead-in",
+        "rounded rectangle",
+        "fdm"
+      ],
+      "use_for": [
+        "storage-box",
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "organizer-system"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/box-with-lift-off-lid/reference.json",
+      "assets": {
+        "step": "models/box-with-lift-off-lid/box-with-lift-off-lid.step",
+        "3mf": "models/box-with-lift-off-lid/box-with-lift-off-lid.3mf",
+        "preview": "models/box-with-lift-off-lid/preview.png",
+        "notes": "models/box-with-lift-off-lid/README.md"
+      }
+    },
+    {
+      "id": "cable-clip",
+      "name": "Cable clip",
+      "summary": "A C-shaped ring on a flat foot that snaps over a cable bundle, held down by one M3 socket head screw through a side tab.",
+      "teaches": "A flexing snap-on ring from one extruded side profile: bore from the bundle diameter plus a fit clearance, mouth narrower than the bundle by a squeeze parameter, printed on its side so the arms bend along the layers.",
+      "tags": [
+        "cable clip",
+        "cable management",
+        "snap-on",
+        "c-clip",
+        "ring",
+        "screw tab",
+        "m3",
+        "fdm",
+        "print on side"
+      ],
+      "use_for": [
+        "cable-management"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/cable-clip/reference.json",
+      "assets": {
+        "step": "models/cable-clip/cable-clip.step",
+        "3mf": "models/cable-clip/cable-clip.3mf",
+        "preview": "models/cable-clip/preview.png",
+        "notes": "models/cable-clip/README.md"
+      }
+    },
+    {
+      "id": "cable-drag-chain",
+      "name": "Cable drag chain",
+      "summary": "A printed cable drag chain (energy chain): identical links that snap together on pins, each joint stopped straight one way and at a set bend the other, so the chain can only roll over itself at its minimum bend radius. A fixed and a moving end mount take M3 screws into heat-set inserts.",
+      "teaches": "Making a chain link parametric so its neighbours always fit: back plates outside and front plates inside, the same rounded end round each pivot, a snap pin with a lead-in, and a stop peg riding in an arc slot whose two ends are the straight stop and the bend stop; the stop angle comes from the pitch and the minimum bend radius (2 asin(pitch / 2 bend_r)), so the bend radius holds whatever the link count or bundle width. Also: one link patterned by an expression count for the straight pose, and pose scripts that turn each link by its angle and move it to the last one's pivot.",
+      "tags": [
+        "drag chain",
+        "energy chain",
+        "cable chain",
+        "cable carrier",
+        "links",
+        "snap fit",
+        "pin",
+        "bend stop",
+        "bend radius",
+        "pattern",
+        "cable management",
+        "cnc",
+        "3d printer",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "cable-management",
+        "multi-part-printed-assembly",
+        "motorized-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/cable-drag-chain/reference.json",
+      "assets": {
+        "step": "models/cable-drag-chain/cable-drag-chain.step",
+        "3mf": "models/cable-drag-chain/cable-drag-chain.3mf",
+        "preview": "models/cable-drag-chain/preview.png",
+        "notes": "models/cable-drag-chain/README.md"
+      }
+    },
+    {
+      "id": "cam-follower-mechanism",
+      "name": "Cam and follower mechanism",
+      "summary": "A hand-cranked cam and follower mechanism: one printed shaft on two 608 bearings turns an eccentric cam and a tangent cam half a turn apart, each lifting a flat-faced follower that slides in a D-shaped guide and is pushed back onto its cam by a cited compression spring.",
+      "teaches": "Placing a follower from its cam's support function, the height of the cam's highest point at the shaft angle (Ra - e cos(ang) for an eccentric disc, max(Rb, rn + d cos(ang)) for a tangent cam), so one angle parameter poses the whole mechanism with the follower's face touching its cam at every angle and lift; a tangent cam drawn as two circles and their straight flanks from expressions; D-flats that key the cams to the shaft and stop the followers turning.",
+      "tags": [
+        "cam",
+        "follower",
+        "eccentric cam",
+        "tangent cam",
+        "flat-faced follower",
+        "compression spring",
+        "camshaft",
+        "d-shaft",
+        "608 bearing",
+        "crank",
+        "mechanism",
+        "poses",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "motorized-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/cam-follower-mechanism/reference.json",
+      "assets": {
+        "step": "models/cam-follower-mechanism/cam-follower-mechanism.step",
+        "3mf": "models/cam-follower-mechanism/cam-follower-mechanism.3mf",
+        "preview": "models/cam-follower-mechanism/preview.png",
+        "notes": "models/cam-follower-mechanism/README.md"
+      }
+    },
+    {
+      "id": "clear-lid-desktop-terrarium",
+      "name": "Clear-lid desktop terrarium",
+      "summary": "A desktop terrarium of bought 1/8 in clear acrylic panels (floor, four sides and a loose lid) held by eight printed corners, on a printed service base: a Wet Bay with a slide-out Reservoir at the left and an Electronics Bay with a slide-out Arduino Uno tray at the right, each with its own walls, joined by a Spacer that sets the width. A removable Misting Module hooks over the back panel and carries a peristaltic pump outside the enclosure, its outlet through the hook to a nozzle inside and its suction tube down into the Reservoir; the pump's wires run in a groove along the base's back, outside both bays.",
+      "teaches": "Building an enclosure around off-the-shelf panels with printed corners whose slots are sized to the panel's thickest tolerance; making a base parametric in width with one width-dependent Spacer so the wet and electronics modules, their drawers and the corners stay the same parts at every width; keeping water and wiring apart by giving each its own bay and routing the wires in a groove outside both bays, then checking a drawer's whole slide against the wiring and the tubing.",
+      "tags": [
+        "terrarium",
+        "vivarium",
+        "enclosure",
+        "acrylic",
+        "clear panels",
+        "panel corner",
+        "corner connector",
+        "lid",
+        "misting",
+        "mister",
+        "pump",
+        "peristaltic",
+        "reservoir",
+        "drawer",
+        "slide-out",
+        "arduino",
+        "uno",
+        "electronics tray",
+        "wet and dry",
+        "cable groove",
+        "modular",
+        "width",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "storage-box",
+        "sensor-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/clear-lid-desktop-terrarium/reference.json",
+      "assets": {
+        "step": "models/clear-lid-desktop-terrarium/clear-lid-desktop-terrarium.step",
+        "3mf": "models/clear-lid-desktop-terrarium/clear-lid-desktop-terrarium.3mf",
+        "preview": "models/clear-lid-desktop-terrarium/preview.png",
+        "notes": "models/clear-lid-desktop-terrarium/README.md"
+      }
+    },
+    {
+      "id": "clevis-with-captive-printed-pin",
+      "name": "Clevis with captive printed pin",
+      "summary": "A printed clevis on a host plate, a link between its cheeks, and a printed snap pin with a head, a split tip and two barbs that spring out past the far cheek, so the pin is held in but can be squeezed and pushed out to replace it.",
+      "teaches": "Pin insertion, retention and pivot clearance as separate, driven numbers: a split pin whose prong bend while the barbs pass the holes, its strain, and the barbs' hold on the far cheek are all derived parameters; the split's width follows the bend; the eye sits swing_c over the base so the link turns through 180 deg; and the pin prints on its side on a flat so its length is in the layers.",
+      "tags": [
+        "clevis",
+        "pin joint",
+        "pivot",
+        "snap pin",
+        "split pin",
+        "barb",
+        "captive pin",
+        "replaceable pin",
+        "printed pin",
+        "joinery",
+        "print orientation",
+        "heat-set insert"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "replacement-part",
+        "hinged-box",
+        "test-fixture"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/clevis-with-captive-printed-pin/reference.json",
+      "assets": {
+        "step": "models/clevis-with-captive-printed-pin/clevis-with-captive-printed-pin.step",
+        "3mf": "models/clevis-with-captive-printed-pin/clevis-with-captive-printed-pin.3mf",
+        "preview": "models/clevis-with-captive-printed-pin/preview.png",
+        "notes": "models/clevis-with-captive-printed-pin/README.md"
+      }
+    },
+    {
+      "id": "compact-bench-scale",
+      "name": "Compact bench scale",
+      "summary": "A compact bench scale in four printed parts around a bar load cell: a base with a shell wall, a pedestal for the cell's fixed end, four overload stop posts and a pocket for the electronics tray; a floating platform with a boss on the cell's free end; a tray for an Adafruit NAU7802 board; the 20 kg Adafruit bar load cell and the NAU7802 are reference bodies.",
+      "teaches": "Routing force through a sensor instead of around it: the platform touches only the load cell (boss on its free end), the cell touches only the pedestal, and every other gap (shell wall, stop posts, tray) is a named clearance, so the platform can be resized without moving the mounting pattern or letting it rub the shell.",
+      "tags": [
+        "scale",
+        "load cell",
+        "bar load cell",
+        "nau7802",
+        "strain gauge",
+        "platform",
+        "overload stop",
+        "float",
+        "force path",
+        "electronics tray",
+        "assembly",
+        "exploded",
+        "bench"
+      ],
+      "use_for": [
+        "sensor-product",
+        "electronics-enclosure",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/compact-bench-scale/reference.json",
+      "assets": {
+        "step": "models/compact-bench-scale/compact-bench-scale.step",
+        "3mf": "models/compact-bench-scale/compact-bench-scale.3mf",
+        "preview": "models/compact-bench-scale/preview.png",
+        "notes": "models/compact-bench-scale/README.md"
+      }
+    },
+    {
+      "id": "crown-wedge",
+      "name": "Crown wedge",
+      "summary": "A single-body shape study: a 120 x 56 mm base outline under one broad crest (24 mm) that falls to 8 mm at both ends, lofted through arch sections that follow a side profile and a plan outline.",
+      "teaches": "Moving one broad crest along a lofted body without a second hump: draw the side profile (monotone either side of the crest, zero slope on it) and the plan outline first, then drive every arch section from those two curves and close both ends in a pinpoint.",
+      "tags": [
+        "loft",
+        "crest",
+        "hump",
+        "silhouette",
+        "organic",
+        "section",
+        "spline",
+        "mouse",
+        "shape study",
+        "zebra"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "organic-shape-study"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/crown-wedge/reference.json",
+      "assets": {
+        "step": "models/crown-wedge/crown-wedge.step",
+        "3mf": "models/crown-wedge/crown-wedge.3mf",
+        "preview": "models/crown-wedge/preview.png",
+        "notes": "models/crown-wedge/README.md"
+      }
+    },
+    {
+      "id": "desk-cable-grommet",
+      "name": "Desk cable grommet",
+      "summary": "A two-part desk cable grommet for 60 mm and 80 mm desk holes: a sleeve that lines the hole with a flange on the desk top, and a cap that drops flush into the flange with a slot for the cables.",
+      "teaches": "A two-part round fitting from one revolved half-section: the sleeve's outside diameter is the hole minus a fit clearance, a counterbore in the flange seats a separate cap flush, and the cap's slot is a stadium cut from its centre out past its rim.",
+      "tags": [
+        "desk grommet",
+        "cable grommet",
+        "cable management",
+        "desk hole",
+        "60 mm",
+        "80 mm",
+        "two-part",
+        "cap",
+        "revolve",
+        "fdm"
+      ],
+      "use_for": [
+        "cable-management",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desk-cable-grommet/reference.json",
+      "assets": {
+        "step": "models/desk-cable-grommet/desk-cable-grommet.step",
+        "3mf": "models/desk-cable-grommet/desk-cable-grommet.3mf",
+        "preview": "models/desk-cable-grommet/preview.png",
+        "notes": "models/desk-cable-grommet/README.md"
+      }
+    },
+    {
+      "id": "desk-edge-headphone-hanger",
+      "name": "Desk-edge headphone hanger",
+      "summary": "A headphone hook that clamps to a desk edge: a C-shaped clamp over the desk top with an M3 screw in a heat-set insert in the lower jaw, a printed thumb knob on the screw head, and an open seat with an end lip below the desk. Desk thickness is a parameter.",
+      "teaches": "Driving a clamp from the thing it grips: the jaw opening is the desk thickness plus a slide-on gap, and the screw length sets the largest gap, since the screw has to cross it before it can bear on the desk.",
+      "tags": [
+        "headphone hanger",
+        "headphone hook",
+        "desk clamp",
+        "c-clamp",
+        "thumbscrew",
+        "heat-set insert",
+        "m3",
+        "fdm"
+      ],
+      "use_for": [
+        "device-stand",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desk-edge-headphone-hanger/reference.json",
+      "assets": {
+        "step": "models/desk-edge-headphone-hanger/desk-edge-headphone-hanger.step",
+        "3mf": "models/desk-edge-headphone-hanger/desk-edge-headphone-hanger.3mf",
+        "preview": "models/desk-edge-headphone-hanger/preview.png",
+        "notes": "models/desk-edge-headphone-hanger/README.md"
+      }
+    },
+    {
+      "id": "desk-fan",
+      "name": "Desk fan",
+      "summary": "A tilting desk fan in six printed parts: a motor housing, a bladed hub on the motor shaft, a rear and a front grille that clamp a shroud ring, and a base with a yoke, a tilt pivot, a switch pocket and a cable channel.",
+      "teaches": "Building a motor-driven multi-part assembly around a purchased motor: shaft hub with a set screw, a housing screwed to its grille through a spigot, a lap-jointed shroud that closes with four screws, a pivot that tilts the whole fan by one angle parameter, and a base whose height is derived from the tilt it must clear.",
+      "tags": [
+        "fan",
+        "desk fan",
+        "motor",
+        "blade",
+        "hub",
+        "set screw",
+        "grille",
+        "shroud",
+        "tilt pivot",
+        "yoke",
+        "switch pocket",
+        "cable channel",
+        "heat-set insert",
+        "exploded",
+        "assembly",
+        "DC motor"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "motorized-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desk-fan/reference.json",
+      "assets": {
+        "step": "models/desk-fan/desk-fan.step",
+        "3mf": "models/desk-fan/desk-fan.3mf",
+        "preview": "models/desk-fan/preview.png",
+        "notes": "models/desk-fan/README.md"
+      }
+    },
+    {
+      "id": "desk-lamp-with-hinged-arm",
+      "name": "Desk lamp with hinged arm",
+      "summary": "A desk lamp: a weighted base with a screw-on cover, two printed arm links on M3 friction hinges, and a lamp head that holds a 20 mm LED star board, with cable channels in the base and both links.",
+      "teaches": "Building a posed multi-part assembly whose joints are friction hinges: three lap joints each clamped by one M3 screw into a heat-set insert, with the pose, link lengths and head tilt all driven by parameters, plus the interference sweep that finds where the pose parameters collide.",
+      "tags": [
+        "lamp",
+        "desk lamp",
+        "friction hinge",
+        "hinged arm",
+        "weighted base",
+        "LED",
+        "cable channel",
+        "heat-set insert",
+        "exploded",
+        "assembly",
+        "pose"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "freeform-product-shell",
+        "cable-management",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desk-lamp-with-hinged-arm/reference.json",
+      "assets": {
+        "step": "models/desk-lamp-with-hinged-arm/desk-lamp-with-hinged-arm.step",
+        "3mf": "models/desk-lamp-with-hinged-arm/desk-lamp-with-hinged-arm.3mf",
+        "preview": "models/desk-lamp-with-hinged-arm/preview.png",
+        "notes": "models/desk-lamp-with-hinged-arm/README.md"
+      }
+    },
+    {
+      "id": "desktop-air-quality-monitor",
+      "name": "Desktop air-quality monitor",
+      "summary": "A desktop air-quality monitor in three printed parts: a vented front shell, a removable sensor-and-controller tray that slides in from the back on rails, and a rear cover with a USB cable notch, built round a particulate-sensor module envelope (PMS5003 defaults), a controller-board envelope and a right-angle USB-C plug.",
+      "teaches": "Splitting a product so one module can be swapped without touching the exterior: the module's size drives only the tray's cradle, the tray sits at a fixed depth set by the largest module, the air path is a centreline plus keep-out boxes between the module's ports and the vents, and the tray slides out the back for service while the cable stays plugged in.",
+      "tags": [
+        "air quality",
+        "particulate sensor",
+        "pms5003",
+        "airgradient",
+        "tray",
+        "sensor swap",
+        "vents",
+        "airflow",
+        "usb cable",
+        "service",
+        "assembly",
+        "exploded",
+        "subassemblies"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "sensor-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desktop-air-quality-monitor/reference.json",
+      "assets": {
+        "step": "models/desktop-air-quality-monitor/desktop-air-quality-monitor.step",
+        "3mf": "models/desktop-air-quality-monitor/desktop-air-quality-monitor.3mf",
+        "preview": "models/desktop-air-quality-monitor/preview.png",
+        "notes": "models/desktop-air-quality-monitor/README.md"
+      }
+    },
+    {
+      "id": "desktop-bluetooth-speaker",
+      "name": "Desktop Bluetooth speaker",
+      "summary": "An upward-firing desktop Bluetooth speaker, about 5 in across and 10 in tall, in four PETG parts on one axis: a base with the Dayton KABM-30M amp board, the volume pot and a USB-C port; a grille frame with a band for fabric mesh; a connector ring; and a top whose face carries a Dayton DMA70-4 driver facing up.",
+      "teaches": "Stacking a round product from revolved parts: each part is one half-section revolved about the axis, every joint is a spigot ring (location) with three radial M3 screws into inserts (retention), and the driver mount from speaker-driver-mount sits in the top face. The unconfirmed driver dimensions stay parameters.",
+      "tags": [
+        "speaker",
+        "bluetooth speaker",
+        "dma70-4",
+        "kabm-30m",
+        "petg",
+        "revolved",
+        "spigot",
+        "radial screws",
+        "fabric grille",
+        "assembly",
+        "exploded"
+      ],
+      "use_for": [
+        "audio-product",
+        "freeform-product-shell",
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desktop-bluetooth-speaker/reference.json",
+      "assets": {
+        "step": "models/desktop-bluetooth-speaker/desktop-bluetooth-speaker.step",
+        "3mf": "models/desktop-bluetooth-speaker/desktop-bluetooth-speaker.3mf",
+        "preview": "models/desktop-bluetooth-speaker/preview.png",
+        "notes": "models/desktop-bluetooth-speaker/README.md"
+      }
+    },
+    {
+      "id": "desktop-label-dispenser",
+      "name": "Desktop label dispenser",
+      "summary": "A manual peel-off dispenser for a roll of backed labels in seven printed parts: a base with cheeks, a roll cradle (spindle) with a screwed-on flange cap, a feed guide, a peel plate with a radiused nose, and a sensor bracket and clamp that hold an Omron EE-SX670 slot sensor over the web's edge.",
+      "teaches": "Designing a path for flexible material: the web's height and centre line are fixed by the roll and the peel nose, and the roll cradle, guide rails and sensor all hang from those, so changing the label width moves only X positions and the feed path and the sensor's optical axis stay where they were.",
+      "tags": [
+        "label dispenser",
+        "peel",
+        "label roll",
+        "slot sensor",
+        "gap sensor",
+        "feed path",
+        "spindle",
+        "guide",
+        "web",
+        "flexible material",
+        "assembly",
+        "exploded",
+        "subassemblies"
+      ],
+      "use_for": [
+        "flexible-material-feed",
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desktop-label-dispenser/reference.json",
+      "assets": {
+        "step": "models/desktop-label-dispenser/desktop-label-dispenser.step",
+        "3mf": "models/desktop-label-dispenser/desktop-label-dispenser.3mf",
+        "preview": "models/desktop-label-dispenser/preview.png",
+        "notes": "models/desktop-label-dispenser/README.md"
+      }
+    },
+    {
+      "id": "desktop-voice-recorder",
+      "name": "Desktop voice recorder",
+      "summary": "A desk voice recorder in three printed parts: a faceplate with a speaker grille, a mic opening, two knobs, a fader and two buttons; an electronics carrier for an Adafruit Feather and an I2S amp that clamps the speaker and mic board and passes the mic wiring through a slot; and a back cover that holds an 18650 cell and presses the boards onto their pegs.",
+      "teaches": "Building a product around a speaker that can change size: the controls hang from the bottom edge and the speaker from the top, so changing spk_d reshapes only the grille, the speaker ring and the clamp ring, and a reference body for the mic wiring proves the cable path stays clear. Each joint separates location (rings, pegs, outlines with clearance) from retention (clamp rings, hold-down posts, M3 screws into heat-set inserts).",
+      "tags": [
+        "voice recorder",
+        "feather",
+        "rp2350",
+        "i2s amp",
+        "max98357a",
+        "mems microphone",
+        "oval speaker",
+        "18650",
+        "grille",
+        "controls",
+        "assembly",
+        "exploded",
+        "parameter test"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "audio-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/desktop-voice-recorder/reference.json",
+      "assets": {
+        "step": "models/desktop-voice-recorder/desktop-voice-recorder.step",
+        "3mf": "models/desktop-voice-recorder/desktop-voice-recorder.3mf",
+        "preview": "models/desktop-voice-recorder/preview.png",
+        "notes": "models/desktop-voice-recorder/README.md"
+      }
+    },
+    {
+      "id": "detent-rotary-selector-knob",
+      "name": "Detent rotary selector knob",
+      "summary": "A rotary selector knob with click stops: knob-on-shaft's D-bore, flutes and pointer on a skirt with one V-notch per position, and a detent plate clamped under the control's nut whose curved flexure arm drops a V-nub into the notch facing it; ticks on the plate mark the positions. Changing the position count keeps every notch on the nub and every tick under the pointer.",
+      "teaches": "Indexing a detent from one parameter: the notch under the nub and the tick under the pointer are each one feature, patterned npos times about the axis from that start, so any count keeps the detent and the marks aligned; the click comes from a curved flexure arm long enough (an arc, not a short upright) to take the notch depth at a low strain.",
+      "tags": [
+        "knob",
+        "rotary selector",
+        "detent",
+        "click",
+        "indexed",
+        "notches",
+        "flexure",
+        "cantilever",
+        "pointer",
+        "position marks",
+        "D-shaft",
+        "potentiometer",
+        "encoder",
+        "switch",
+        "pattern",
+        "fdm"
+      ],
+      "use_for": [
+        "replacement-part",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/detent-rotary-selector-knob/reference.json",
+      "assets": {
+        "step": "models/detent-rotary-selector-knob/detent-rotary-selector-knob.step",
+        "3mf": "models/detent-rotary-selector-knob/detent-rotary-selector-knob.3mf",
+        "preview": "models/detent-rotary-selector-knob/preview.png",
+        "notes": "models/detent-rotary-selector-knob/README.md"
+      }
+    },
+    {
+      "id": "device-stand",
+      "name": "Device stand",
+      "summary": "A phone or small tablet stand with a front lip, a slanted back support at a set lean angle, a rear leg with a weight-saving window, and a cable notch through the lip.",
+      "teaches": "Driving a slanted support from an angle parameter with sin, cos and tan in sketch expressions, so the slot, support and base all follow the lean, and drawing the whole stand as one side profile so it prints on its side.",
+      "tags": [
+        "phone stand",
+        "tablet stand",
+        "device stand",
+        "angle parameter",
+        "trigonometric expressions",
+        "lean angle",
+        "cable notch",
+        "lightening window",
+        "fdm",
+        "print on side"
+      ],
+      "use_for": [
+        "device-stand"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/device-stand/reference.json",
+      "assets": {
+        "step": "models/device-stand/device-stand.step",
+        "3mf": "models/device-stand/device-stand.3mf",
+        "preview": "models/device-stand/preview.png",
+        "notes": "models/device-stand/README.md"
+      }
+    },
+    {
+      "id": "din-rail-mount-clip",
+      "name": "DIN rail mount clip",
+      "summary": "A clip that snaps onto 35 mm top-hat DIN rail (EN 60715 TH35, 7.5 or 15 mm deep) and carries a circuit board on two M3 heat-set insert bosses.",
+      "teaches": "A snap-on clip from one extruded cross-section: a fixed hook on one side, and on the other a short latch lip in the middle of a beam freed from the plate by a relief slot, so the beam bends like one fixed at both ends and its strain can be worked out by hand.",
+      "tags": [
+        "din rail",
+        "ts35",
+        "th35",
+        "top hat rail",
+        "en 60715",
+        "snap fit",
+        "clip",
+        "pcb mount",
+        "heat-set insert",
+        "m3",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "wall-mount"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/din-rail-mount-clip/reference.json",
+      "assets": {
+        "step": "models/din-rail-mount-clip/din-rail-mount-clip.step",
+        "3mf": "models/din-rail-mount-clip/din-rail-mount-clip.3mf",
+        "preview": "models/din-rail-mount-clip/preview.png",
+        "notes": "models/din-rail-mount-clip/README.md"
+      }
+    },
+    {
+      "id": "double-ended-spline-key",
+      "name": "Double-ended spline key",
+      "summary": "Two flat panels joined edge to edge by a printed key with a bow-tie section, two dovetails back to back, slid into matching dovetail grooves along both panels' edges. It holds them flush and stops them pulling apart beyond a set play, with no fastener showing on either face; it comes in four short segments that print standing on end, and any segment can be slid out and replaced.",
+      "teaches": "Joining panels edge to edge with a hidden, replaceable key: the key's neck holds the faces flush, its splayed ends lock into undercut grooves, and the flank slope sets how far the panels can part, kc x 2 x depth / (width spread). Also: splitting a long printed key into segments so each prints with its neck's load along the layers.",
+      "tags": [
+        "joinery",
+        "joint",
+        "spline",
+        "key",
+        "bow tie",
+        "butterfly key",
+        "double dovetail",
+        "edge joint",
+        "panel",
+        "hidden fastener",
+        "flush",
+        "replaceable",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "freeform-product-shell",
+        "organizer-system"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/double-ended-spline-key/reference.json",
+      "assets": {
+        "step": "models/double-ended-spline-key/double-ended-spline-key.step",
+        "3mf": "models/double-ended-spline-key/double-ended-spline-key.3mf",
+        "preview": "models/double-ended-spline-key/preview.png",
+        "notes": "models/double-ended-spline-key/README.md"
+      }
+    },
+    {
+      "id": "electronics-enclosure",
+      "name": "Electronics enclosure",
+      "summary": "A two-part printed case for a Raspberry Pi 4 Model B: four M2.5 heat-set standoffs on the board's mounting pattern, cutouts for every edge connector sized from the official drawing, floor and lid vents, and a lid held by four M3 screws into heat-set inserts in corner bosses.",
+      "teaches": "Driving a whole enclosure from a block of fixed board constants: the cavity, bosses, standoffs and port cutouts are all derived from the drawing's positions, so another board needs only a new constants block.",
+      "tags": [
+        "raspberry pi",
+        "enclosure",
+        "standoffs",
+        "connector cutouts",
+        "vents",
+        "heat-set insert",
+        "M2.5",
+        "M3",
+        "lid",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/electronics-enclosure/reference.json",
+      "assets": {
+        "step": "models/electronics-enclosure/electronics-enclosure.step",
+        "3mf": "models/electronics-enclosure/electronics-enclosure.3mf",
+        "preview": "models/electronics-enclosure/preview.png",
+        "notes": "models/electronics-enclosure/README.md"
+      }
+    },
+    {
+      "id": "ergonomic-tool-handle",
+      "name": "Ergonomic tool handle",
+      "summary": "A screwdriver handle for 1/4 in hex bits: an elliptical grip swept along the axis and scaled by a spline rail (neck, belly, end), a seat for a copper ferrule cut from 1/2 in Type L tube, a hex bore and a 6 x 2 mm magnet that holds the bit.",
+      "teaches": "A grip with a varying section as one solid.sweep: an ellipse swept along a straight path with one spline rail, so the section scales with the rail's distance from the axis; every interface (ferrule seat, hex bore, magnet pocket) measured from the front face, so changing the grip's length moves only the back end.",
+      "tags": [
+        "handle",
+        "grip",
+        "screwdriver",
+        "tool handle",
+        "sweep",
+        "spline",
+        "rail",
+        "ferrule",
+        "hex bit",
+        "magnet",
+        "ergonomic",
+        "fdm"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/ergonomic-tool-handle/reference.json",
+      "assets": {
+        "step": "models/ergonomic-tool-handle/ergonomic-tool-handle.step",
+        "3mf": "models/ergonomic-tool-handle/ergonomic-tool-handle.3mf",
+        "preview": "models/ergonomic-tool-handle/preview.png",
+        "notes": "models/ergonomic-tool-handle/README.md"
+      }
+    },
+    {
+      "id": "extrusion-corner-bracket",
+      "name": "2020 extrusion corner bracket",
+      "summary": "An L bracket that joins two 20 x 20 mm aluminium extrusions with a 6 mm slot at a right angle, with side gussets and M3 clearance holes on each face's slot centreline.",
+      "teaches": "Placing fastener holes from a vendor's slot drawing: the bracket's width is the extrusion face, every hole sits on the slot centreline, the holes are patterned along each leg with a parameter count, and the first hole is pushed out far enough that the two legs' screw heads clear each other.",
+      "tags": [
+        "2020",
+        "aluminium extrusion",
+        "aluminum extrusion",
+        "t-slot",
+        "corner bracket",
+        "angle bracket",
+        "gusset",
+        "misumi 5 series",
+        "m3",
+        "fdm"
+      ],
+      "use_for": [
+        "replacement-part",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/extrusion-corner-bracket/reference.json",
+      "assets": {
+        "step": "models/extrusion-corner-bracket/extrusion-corner-bracket.step",
+        "3mf": "models/extrusion-corner-bracket/extrusion-corner-bracket.3mf",
+        "preview": "models/extrusion-corner-bracket/preview.png",
+        "notes": "models/extrusion-corner-bracket/README.md"
+      }
+    },
+    {
+      "id": "filament-spool-holder",
+      "name": "Filament spool holder",
+      "summary": "A stand for one 1 kg filament spool: a base with two uprights, each with a U-shaped cradle, and a lift-out tube axle the spool turns on. Bore, width and flange diameter are parameters.",
+      "teaches": "Sizing a stand from the part it carries: the axle is the spool's bore less a running clearance, the axle height is half the flange plus a floor gap, and a U cradle (a half-disc plus a rectangle cut through both uprights at once) lets the axle lift out.",
+      "tags": [
+        "filament",
+        "spool holder",
+        "spool stand",
+        "1 kg spool",
+        "axle",
+        "cradle",
+        "3d printer",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "device-stand"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/filament-spool-holder/reference.json",
+      "assets": {
+        "step": "models/filament-spool-holder/filament-spool-holder.step",
+        "3mf": "models/filament-spool-holder/filament-spool-holder.3mf",
+        "preview": "models/filament-spool-holder/preview.png",
+        "notes": "models/filament-spool-holder/README.md"
+      }
+    },
+    {
+      "id": "fit-test-coupon",
+      "name": "Fit test coupon",
+      "summary": "A flat coupon with a ladder of six round holes and six rectangular slots, each a step looser, plus a test pin and a test tab, for measuring the real clearances of a printer, material and orientation.",
+      "teaches": "Driving many features from a few parameters with expressions: each opening's size is nominal plus a clearance that grows by a fixed step, and the coupon's size is derived so nothing overlaps at any setting.",
+      "tags": [
+        "clearance",
+        "tolerance",
+        "calibration",
+        "press fit",
+        "slip fit",
+        "pin",
+        "slot",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "organizer-system",
+        "screw-top-container",
+        "hinged-box",
+        "storage-box",
+        "electronics-enclosure",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/fit-test-coupon/reference.json",
+      "assets": {
+        "step": "models/fit-test-coupon/fit-test-coupon.step",
+        "3mf": "models/fit-test-coupon/fit-test-coupon.3mf",
+        "preview": "models/fit-test-coupon/preview.png",
+        "notes": "models/fit-test-coupon/README.md"
+      }
+    },
+    {
+      "id": "flexure-microscope-stage",
+      "name": "Flexure microscope stage",
+      "summary": "A small transmitted-light microscope round a printed flexure XY stage: one printed plate with a fixed outer frame, an X frame on four leaf flexures and a platform on four more, moved by two M3 push screws in heat-set inserts; a sample table on the platform; an optics tube on a bridge under the stage, with the camera's own lens reversed at its top, the camera board in a pocket at its foot and a clamp screw for focus; a 5 mm LED on an arm above; a stand; and a separate box for the Raspberry Pi 4.",
+      "teaches": "Making the optical axis the datum so the housing and the electronics can change without moving anything on it: X = Y = 0 on the axis and Z = 0 at the sample surface, the stage, optics and LED placed from there, the stand hung below the frame and the electronics box placed beside the stand. Also: a two-level flexure stage cut from one plate, with push pads set so each screw's travel is a parameter; separating location (pins, pocket, bore) from retention (screws) at every joint.",
+      "tags": [
+        "microscope",
+        "flexure",
+        "compliant mechanism",
+        "xy stage",
+        "leaf flexure",
+        "parallelogram",
+        "push screw",
+        "raspberry pi camera",
+        "raspberry pi 4",
+        "led",
+        "optics",
+        "focus",
+        "optical axis",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/flexure-microscope-stage/reference.json",
+      "assets": {
+        "step": "models/flexure-microscope-stage/flexure-microscope-stage.step",
+        "3mf": "models/flexure-microscope-stage/flexure-microscope-stage.3mf",
+        "preview": "models/flexure-microscope-stage/preview.png",
+        "notes": "models/flexure-microscope-stage/README.md"
+      }
+    },
+    {
+      "id": "flip-up-desk-display",
+      "name": "Flip-up desk display",
+      "summary": "A Raspberry Pi Touch Display 2 (5 inch) in a printed carrier under a screwed bezel, on two friction lap hinges at the front of a base that holds a Raspberry Pi 4; it folds flat, screen up, and flips up to stand upright against a stop, with the 15-way ribbon from the display to the Pi crossing the hinge line between the two hinges.",
+      "teaches": "Routing a flat cable across a hinge without letting it be pinched or stretched: put the hinge axis in the cable's own plane and let the cable cross the axis between two separate hinges, so its length changes only by the small bend at the axis, and keep every part a fixed bend radius clear of the crossing so no two faces can close on it at any angle.",
+      "tags": [
+        "display",
+        "touch display",
+        "raspberry pi",
+        "raspberry pi 4",
+        "dsi",
+        "ffc",
+        "ribbon cable",
+        "flat cable",
+        "hinge",
+        "friction hinge",
+        "lap hinge",
+        "cable through hinge",
+        "pinch point",
+        "swing",
+        "stop",
+        "bezel",
+        "flip-up",
+        "fold flat",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "device-stand",
+        "multi-part-printed-assembly",
+        "cable-management"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/flip-up-desk-display/reference.json",
+      "assets": {
+        "step": "models/flip-up-desk-display/flip-up-desk-display.step",
+        "3mf": "models/flip-up-desk-display/flip-up-desk-display.3mf",
+        "preview": "models/flip-up-desk-display/preview.png",
+        "notes": "models/flip-up-desk-display/README.md"
+      }
+    },
+    {
+      "id": "four-axis-desktop-robot-arm",
+      "name": "Four axis desktop robot arm",
+      "summary": "A four-axis desktop arm assembled from four library entries: the worm drive turntable as the base (J1), a NEMA 17 planetary gearbox at the shoulder (J2), a second one riding on the upper arm that drives the elbow (J3) through the GT2 belt tensioner, whose plates are the upper arm, and an HS-311 wrist roll (J4) carrying the servo parallel-jaw gripper. The arm adds a shoulder tower, hub, coupler, elbow mount, forearm with a cable duct, wrist bracket, an upper arm cover and cable clips: 55 parts in seven subassemblies.",
+      "teaches": "Building an assembly from whole library entries without copying them: each is brought in with its parameters, sketches, features and bodies renamed under a prefix, so it keeps working from its own parameters, then placed by a fixed move. Joints are moves driven by angle parameters, applied distal first about axes at their zero-pose positions, so each joint carries everything beyond it; the gear trains' internal parts turn by their ratios (planets spin about their pins and orbit with the carrier, the sun by 1 + z_r/z_s, the worm 40 times the platter) so every mesh stays true in every pose. Reach poses are checked with reference bodies for the motors and servos riding in their joint groups and a clearance check across groups.",
+      "tags": [
+        "robot arm",
+        "4 axis",
+        "assembly",
+        "subassemblies",
+        "joints",
+        "kinematics",
+        "reach",
+        "worm drive",
+        "planetary gearbox",
+        "gt2 belt",
+        "timing belt",
+        "nema 17",
+        "stepper",
+        "servo",
+        "hs-311",
+        "gripper",
+        "cable management",
+        "interference",
+        "exploded",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/four-axis-desktop-robot-arm/reference.json",
+      "assets": {
+        "step": "models/four-axis-desktop-robot-arm/four-axis-desktop-robot-arm.step",
+        "3mf": "models/four-axis-desktop-robot-arm/four-axis-desktop-robot-arm.3mf",
+        "preview": "models/four-axis-desktop-robot-arm/preview.png",
+        "notes": "models/four-axis-desktop-robot-arm/README.md"
+      }
+    },
+    {
+      "id": "gasketed-outdoor-sensor-hub",
+      "name": "Gasketed outdoor sensor hub",
+      "summary": "A printed sensor housing that seals its lid on a 3.53 mm silicone cord: a box with a flanged rim carrying the gasket channel, a lid located by a lip inside the cavity and screwed through ears outside the seal line, an M16 x 1.5 cable gland in one end wall, and a removable sensor tray on four floor pillars.",
+      "teaches": "Keeping a seal's section when the housing is resized: the gasket channel and its two lands are offsets from the cavity wall, with depth and width taken from a face-seal gland table for the cord, and the lands are the lid's compression stops, so the cord is squeezed by the same 0.888 mm at any size. Also: lid screws outside the seal line, a lip that locates the lid separately from the screws that hold it, and a gland placed from the floor so resizing moves it with its wall.",
+      "tags": [
+        "outdoor",
+        "enclosure",
+        "gasket",
+        "o-ring cord",
+        "face seal",
+        "seal channel",
+        "compression stop",
+        "cable gland",
+        "m16",
+        "lock nut",
+        "sensor tray",
+        "removable tray",
+        "lid lip",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "sensor-product",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/gasketed-outdoor-sensor-hub/reference.json",
+      "assets": {
+        "step": "models/gasketed-outdoor-sensor-hub/gasketed-outdoor-sensor-hub.step",
+        "3mf": "models/gasketed-outdoor-sensor-hub/gasketed-outdoor-sensor-hub.3mf",
+        "preview": "models/gasketed-outdoor-sensor-hub/preview.png",
+        "notes": "models/gasketed-outdoor-sensor-hub/README.md"
+      }
+    },
+    {
+      "id": "geneva-indexing-drive",
+      "name": "Geneva indexing drive",
+      "summary": "An external Geneva drive with a hand crank: each turn of the Drive Wheel's 4 mm dowel pin steps the Geneva Wheel one station (4 to 6), and the Drive Wheel's locking disc holds it still between steps. Both wheels hang on printed stubs in two 608 bearings each, in a four-legged Frame.",
+      "teaches": "Deriving a mechanism's geometry from two parameters: with nn stations and centre distance C, the crank radius C sin(180/nn) makes the pin meet each slot at right angles (tangential entry), the slot mouth is at C cos(180/nn), and the locking disc and the Geneva Wheel's concave arcs share one centre when locked. A piecewise expression (max and min) drives the output angle from the crank angle, so one parameter shows entry, mid-index and locked poses.",
+      "tags": [
+        "geneva",
+        "geneva drive",
+        "maltese cross",
+        "indexing",
+        "intermittent motion",
+        "stepper mechanism",
+        "crank",
+        "dowel pin",
+        "608 bearing",
+        "mechanism",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly",
+        "test-fixture"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/geneva-indexing-drive/reference.json",
+      "assets": {
+        "step": "models/geneva-indexing-drive/geneva-indexing-drive.step",
+        "3mf": "models/geneva-indexing-drive/geneva-indexing-drive.3mf",
+        "preview": "models/geneva-indexing-drive/preview.png",
+        "notes": "models/geneva-indexing-drive/README.md"
+      }
+    },
+    {
+      "id": "gridfinity-bin-and-baseplate",
+      "name": "Gridfinity-compatible bin and baseplate",
+      "summary": "A Gridfinity-compatible storage bin sized in 42 mm grid units and 7 mm height units, with stepped feet, magnet pockets and a stacking lip, seated in a matching open-frame baseplate.",
+      "teaches": "Building a standard mating profile as a stack of 45 degree tapered and straight extrudes on one rounded-rectangle outline, then repeating it per grid cell with a feature pattern whose counts are parameters, so bin, lip and baseplate socket stay compatible at any grid size.",
+      "tags": [
+        "gridfinity",
+        "gridfinity-compatible",
+        "bin",
+        "baseplate",
+        "organizer",
+        "grid",
+        "stacking lip",
+        "magnet",
+        "taper",
+        "pattern",
+        "fdm"
+      ],
+      "use_for": [
+        "organizer-system",
+        "storage-box",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/gridfinity-bin-and-baseplate/reference.json",
+      "assets": {
+        "step": "models/gridfinity-bin-and-baseplate/gridfinity-bin-and-baseplate.step",
+        "3mf": "models/gridfinity-bin-and-baseplate/gridfinity-bin-and-baseplate.3mf",
+        "preview": "models/gridfinity-bin-and-baseplate/preview.png",
+        "notes": "models/gridfinity-bin-and-baseplate/README.md"
+      }
+    },
+    {
+      "id": "gt2-belt-pulley-tensioner",
+      "name": "GT2 belt pulley tensioner",
+      "summary": "A GT2 belt drive between two printed plates: a 20 tooth and a 40 tooth pulley, each pressed on a printed D shaft that runs in a 608 in each plate, and a 608 idler on a block that slides in a pocket in the back plate and presses on the back of the slack span, clamped by one M3 screw from outside. Centre distance and belt slack are parameters; the belt length and the slot follow from them.",
+      "teaches": "Sizing a tensioner slot from the belt geometry instead of by eye: the open belt length over two pitch circles, the slack a real belt adds, and the idler deflection that takes that slack up, so the slot runs from where the belt can be fitted to past the deflection for the longest belt within tolerance, at any centre distance. Also: shafts supported at both ends in 608s with the pulley and two washers clamped between the inner rings; D shafts printed lying on their flat; parts built at the origin and moved, so their print faces hold at every parameter value.",
+      "tags": [
+        "belt",
+        "gt2",
+        "timing belt",
+        "pulley",
+        "tensioner",
+        "idler",
+        "slot",
+        "608 bearing",
+        "shaft",
+        "centre distance",
+        "belt length",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/gt2-belt-pulley-tensioner/reference.json",
+      "assets": {
+        "step": "models/gt2-belt-pulley-tensioner/gt2-belt-pulley-tensioner.step",
+        "3mf": "models/gt2-belt-pulley-tensioner/gt2-belt-pulley-tensioner.3mf",
+        "preview": "models/gt2-belt-pulley-tensioner/preview.png",
+        "notes": "models/gt2-belt-pulley-tensioner/README.md"
+      }
+    },
+    {
+      "id": "hand-operated-iris",
+      "name": "Hand-operated iris",
+      "summary": "A hand-operated iris: six identical printed blades in two layers pivot on M3 socket screws standing up through the housing's base, and their pegs run in radial slots in a control ring; turning the ring's lever between two stops in the housing wall closes a centred hexagonal aperture from the 30 mm bore to 8 mm across flats. Checked at three poses only: full open, midpoint and minimum opening.",
+      "teaches": "One control moving several identical parts together while keeping the result centred: every blade is the same part at 60 deg steps, turned about its own pivot by the angle that puts its edge at the pose's aperture, and the ring turns by the angle that keeps the pegs in its slots, both derived from the same aperture parameter. Alternate blades sit in two layers so no blade meets another in its own layer, and an arc slot in each blade clears the next blade's pivot screw.",
+      "tags": [
+        "iris",
+        "diaphragm",
+        "aperture",
+        "blades",
+        "pivot",
+        "linkage",
+        "control ring",
+        "lever",
+        "travel stop",
+        "mechanism",
+        "pattern",
+        "poses",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/hand-operated-iris/reference.json",
+      "assets": {
+        "step": "models/hand-operated-iris/hand-operated-iris.step",
+        "3mf": "models/hand-operated-iris/hand-operated-iris.3mf",
+        "preview": "models/hand-operated-iris/preview.png",
+        "notes": "models/hand-operated-iris/README.md"
+      }
+    },
+    {
+      "id": "handheld-console-graphite",
+      "name": "Graphite handheld console",
+      "summary": "Landscape handheld game console with a lofted bean-shaped two-part shell, D-pad and four buttons, screen bezel, speaker grilles and shoulder buttons.",
+      "teaches": "Lofting a grip-lobed handheld from parameter-driven cross sections, hollowing it with a second inset loft, and splitting it on a parting plane.",
+      "tags": [
+        "handheld",
+        "game console",
+        "loft",
+        "ergonomic",
+        "pico",
+        "speaker grille"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "freeform-product-shell"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/handheld-console-graphite/reference.json",
+      "assets": {
+        "step": "models/handheld-console-graphite/handheld-console-graphite.step",
+        "3mf": "models/handheld-console-graphite/handheld-console-graphite.3mf",
+        "preview": "models/handheld-console-graphite/preview.png",
+        "notes": "models/handheld-console-graphite/README.md"
+      }
+    },
+    {
+      "id": "handheld-drawing-toy",
+      "name": "Handheld drawing toy",
+      "summary": "A two-knob drawing toy held in landscape: a 2.4 in TFT FeatherWing behind a window in the face, a rotary encoder under a knob at each lower corner, a pushbutton and a toggle at the top, and a LiPo battery in the bottom shell. The two shells close with two cantilever snap latches; the knobs are knob-on-shaft knobs.",
+      "teaches": "Placing every control from the one part whose size may change: the encoders, button and toggle are placed from the display board's size, and each control's opening in the face is cut from the same placement, so a bigger or smaller display moves each control and its opening together. Also: snap-fit-latch arms rising from one shell into windows in the other, with the parting plane set from the latch so the arm always fits under the face.",
+      "tags": [
+        "handheld",
+        "drawing toy",
+        "tft featherwing",
+        "rotary encoder",
+        "pec11r",
+        "pushbutton",
+        "toggle switch",
+        "lipo battery",
+        "snap fit",
+        "knob",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/handheld-drawing-toy/reference.json",
+      "assets": {
+        "step": "models/handheld-drawing-toy/handheld-drawing-toy.step",
+        "3mf": "models/handheld-drawing-toy/handheld-drawing-toy.3mf",
+        "preview": "models/handheld-drawing-toy/preview.png",
+        "notes": "models/handheld-drawing-toy/README.md"
+      }
+    },
+    {
+      "id": "hinged-box-with-latch",
+      "name": "Hinged box with latch",
+      "summary": "A shelled box and a flat lid joined by a five-knuckle pin hinge behind the back wall, with opening stops on the box knuckles and a cantilever snap latch at the front.",
+      "teaches": "Splitting one hinge barrel into alternating box and lid knuckles by cutting slots from full-length features, placing the axis so the barrels print flush with the lid, deriving an opening stop face from the lid's top plane rotated to open_angle, and adding a snap latch whose catch is a ridge on the box wall.",
+      "tags": [
+        "hinge",
+        "pin hinge",
+        "knuckle",
+        "hinge pin",
+        "opening stop",
+        "box",
+        "lid",
+        "latch",
+        "snap fit",
+        "cantilever",
+        "clearance",
+        "print in place alternative",
+        "fdm"
+      ],
+      "use_for": [
+        "hinged-box",
+        "storage-box",
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "organizer-system"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/hinged-box-with-latch/reference.json",
+      "assets": {
+        "step": "models/hinged-box-with-latch/hinged-box-with-latch.step",
+        "3mf": "models/hinged-box-with-latch/hinged-box-with-latch.3mf",
+        "preview": "models/hinged-box-with-latch/preview.png",
+        "notes": "models/hinged-box-with-latch/README.md"
+      }
+    },
+    {
+      "id": "hinged-tool-case-with-inserts",
+      "name": "Hinged tool case with inserts",
+      "summary": "A printed tool case: a bottom shell and a deep lid joined by a five-knuckle printed pin hinge, closed by two snap latches, located by a lip on the lid, with three removable organizer trays on a grid. Inside size and grid are parameters.",
+      "teaches": "Assembling a case from library pieces: the hinge and catch of hinged-box-with-latch and the arm of snap-fit-latch on two shells, alignment (the lid lip) kept apart from retention (the latches), the hinge axis set on the parting plane so a deep lid swings clear, and trays laid out on a grid that one pair of counts drives.",
+      "tags": [
+        "tool case",
+        "toolbox",
+        "hinged case",
+        "pin hinge",
+        "snap latch",
+        "organizer",
+        "inserts",
+        "trays",
+        "grid",
+        "assembly",
+        "exploded"
+      ],
+      "use_for": [
+        "hinged-box",
+        "organizer-system",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/hinged-tool-case-with-inserts/reference.json",
+      "assets": {
+        "step": "models/hinged-tool-case-with-inserts/hinged-tool-case-with-inserts.step",
+        "3mf": "models/hinged-tool-case-with-inserts/hinged-tool-case-with-inserts.3mf",
+        "preview": "models/hinged-tool-case-with-inserts/preview.png",
+        "notes": "models/hinged-tool-case-with-inserts/README.md"
+      }
+    },
+    {
+      "id": "joinery-fit-test-plate",
+      "name": "Joinery fit-test plate",
+      "summary": "One plate for the printed joinery kit: a row of round holes, a row of flat slots and a row of dovetail grooves, each in six columns from 0.05 to 0.45 mm gap per side, labelled by notches in the edges (columns 1 to 6 along the front, rows 1 to 3 down the left). A round peg, a flat tab and a dovetail key at nominal size try each column, so one print tells you which gap to use for every joint in the kit on that printer, material and orientation.",
+      "teaches": "Choosing printed clearances by test, not by a single number: grade one gap per side across columns, label the columns on the part itself (notches, since a label you can feel survives any slicer), and map each joint's own clearance parameter to the row that tests it, with its conversion (diametral, per side, or square to a flank).",
+      "tags": [
+        "joinery",
+        "fit test",
+        "test plate",
+        "clearance",
+        "tolerance",
+        "calibration",
+        "test coupon",
+        "peg",
+        "hole",
+        "slot",
+        "tab",
+        "dovetail",
+        "labelled",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/joinery-fit-test-plate/reference.json",
+      "assets": {
+        "step": "models/joinery-fit-test-plate/joinery-fit-test-plate.step",
+        "3mf": "models/joinery-fit-test-plate/joinery-fit-test-plate.3mf",
+        "preview": "models/joinery-fit-test-plate/preview.png",
+        "notes": "models/joinery-fit-test-plate/README.md"
+      }
+    },
+    {
+      "id": "keyed-tapered-peg",
+      "name": "Keyed tapered peg",
+      "summary": "A tapered peg under a seating shoulder on one printed part, in a matching tapered socket in the other. A flat on one side of the peg and socket lets it go in one way only, the shoulder lands on the socket part's face and sets the depth, and a push-out hole from underneath frees it.",
+      "teaches": "Separating the jobs of a peg joint: the taper centres the part as it goes in, the asymmetric key sets which way round it goes, the shoulder sets the depth so the taper can keep its gap and never wedge, and a push-out hole makes it removable. Also: modelling a D-flat key on a taper as a cut on the peg and a fill in the socket, offset by half the clearance.",
+      "tags": [
+        "joinery",
+        "joint",
+        "peg",
+        "taper",
+        "tapered dowel",
+        "key",
+        "d-flat",
+        "poka-yoke",
+        "asymmetric",
+        "keyed",
+        "shoulder",
+        "seating",
+        "push-out hole",
+        "removable",
+        "alignment",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "replacement-part",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/keyed-tapered-peg/reference.json",
+      "assets": {
+        "step": "models/keyed-tapered-peg/keyed-tapered-peg.step",
+        "3mf": "models/keyed-tapered-peg/keyed-tapered-peg.3mf",
+        "preview": "models/keyed-tapered-peg/preview.png",
+        "notes": "models/keyed-tapered-peg/README.md"
+      }
+    },
+    {
+      "id": "kinematic-magnetic-mount",
+      "name": "Kinematic magnetic mount",
+      "summary": "A two-plate Maxwell kinematic mount held shut by magnets: three 8 mm steel balls in the top plate sit in three radial 90 degree V-grooves in the base, 120 degrees apart, and three pairs of 6 x 2 mm disc magnets in the mating faces pull the plates together across a set gap. The top lifts off and drops back to the same place.",
+      "teaches": "Making an exactly constrained (kinematic) mount parametric: three balls in three radial V-grooves give six point contacts, one per degree of freedom, and the seat height follows from the groove alone (a ball sits r*sqrt(2) above a 90 degree groove's root), so the ball circle can grow with the plate while the groove section, each ball's seat and the magnets' gap stay fixed.",
+      "tags": [
+        "kinematic mount",
+        "kinematic coupling",
+        "maxwell coupling",
+        "v-groove",
+        "steel ball",
+        "magnet",
+        "quick release",
+        "repeatable",
+        "fixture",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "wall-mount",
+        "device-stand",
+        "multi-part-printed-assembly",
+        "test-fixture"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/kinematic-magnetic-mount/reference.json",
+      "assets": {
+        "step": "models/kinematic-magnetic-mount/kinematic-magnetic-mount.step",
+        "3mf": "models/kinematic-magnetic-mount/kinematic-magnetic-mount.3mf",
+        "preview": "models/kinematic-magnetic-mount/preview.png",
+        "notes": "models/kinematic-magnetic-mount/README.md"
+      }
+    },
+    {
+      "id": "knob-on-shaft",
+      "name": "Knob on shaft",
+      "summary": "A fluted replacement knob that pushes onto a D-shaft, with a recess that clears the panel nut, a pointer groove over the flat, and a row for knurled shafts.",
+      "teaches": "A D-bore made as a round bore with a flat key joined back in, so no arc meets a line at a tangent at any clearance, plus a feature pattern whose count is a parameter and a configuration row that suppresses the key for a round bore.",
+      "tags": [
+        "knob",
+        "potentiometer knob",
+        "encoder knob",
+        "d-shaft",
+        "d-bore",
+        "knurled shaft",
+        "replacement part",
+        "grip flutes",
+        "circular pattern",
+        "configuration",
+        "pointer",
+        "fdm"
+      ],
+      "use_for": [
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/knob-on-shaft/reference.json",
+      "assets": {
+        "step": "models/knob-on-shaft/knob-on-shaft.step",
+        "3mf": "models/knob-on-shaft/knob-on-shaft.3mf",
+        "preview": "models/knob-on-shaft/preview.png",
+        "notes": "models/knob-on-shaft/README.md"
+      }
+    },
+    {
+      "id": "lead-screw-z-axis",
+      "name": "Lead screw Z axis",
+      "summary": "A vertical lead screw axis: a NEMA 17 under the Bottom Mount turns a TR8x8 lead screw through a 5 to 8 mm flexible coupler, the screw's top runs in a 608 in the Top Block, and a Carriage on four LM8UU bearings rides two 8 mm rods, driven by a small Delrin anti-backlash nut hung under its bridge.",
+      "teaches": "Making a linear axis parametric in its travel: the rods, the screw and the Top Block's height all follow travel, while the rod spacing, the nut's place on the carriage and the motor interface stay fixed; the carriage's end stops sit a set clearance short of each block, and pos (0 to 1) puts it anywhere between them for clash checks at both ends.",
+      "tags": [
+        "lead screw",
+        "z axis",
+        "linear axis",
+        "tr8x8",
+        "t8",
+        "anti-backlash nut",
+        "lm8uu",
+        "linear bearing",
+        "8 mm rod",
+        "nema 17",
+        "stepper",
+        "coupler",
+        "608 bearing",
+        "3d printer",
+        "cnc",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly",
+        "test-fixture"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/lead-screw-z-axis/reference.json",
+      "assets": {
+        "step": "models/lead-screw-z-axis/lead-screw-z-axis.step",
+        "3mf": "models/lead-screw-z-axis/lead-screw-z-axis.3mf",
+        "preview": "models/lead-screw-z-axis/preview.png",
+        "notes": "models/lead-screw-z-axis/README.md"
+      }
+    },
+    {
+      "id": "living-hinge-flip-top-cap",
+      "name": "Living-hinge flip-top cap",
+      "summary": "A one-piece flip-top cap printed open: base upright, lid upside down beside it, joined by a thin hinge web whose length is pi x its thickness / 2, so it folds 180 deg with no inner radius and puts the lid's rim exactly on the base's seat; a bead on the lid's skirt rides over the crest of a bead on the base's collar and holds the lid shut, and a plug closes the orifice. Hinge fatigue is untested.",
+      "teaches": "Laying out a living hinge so the part prints flat and folds true: the mating faces of both halves sit in the hinge's plane, the lid's height equals the base's height to its seat so both stand on the bed, and the web's length is set from its thickness (pi t / 2 for a 180 deg fold with no inner radius), which keeps its volume when it folds into a half-disc; the closed pose is the lid turned 180 deg about the fold axis with the web swapped for its folded shape.",
+      "tags": [
+        "living hinge",
+        "flip-top",
+        "flip top cap",
+        "cap",
+        "lid",
+        "snap bead",
+        "over-centre snap",
+        "plug",
+        "orifice",
+        "one piece",
+        "print in place",
+        "fold",
+        "PP",
+        "PETG",
+        "poses",
+        "revolve",
+        "fdm"
+      ],
+      "use_for": [
+        "hinged-box",
+        "screw-top-container",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/living-hinge-flip-top-cap/reference.json",
+      "assets": {
+        "step": "models/living-hinge-flip-top-cap/living-hinge-flip-top-cap.step",
+        "3mf": "models/living-hinge-flip-top-cap/living-hinge-flip-top-cap.3mf",
+        "preview": "models/living-hinge-flip-top-cap/preview.png",
+        "notes": "models/living-hinge-flip-top-cap/README.md"
+      }
+    },
+    {
+      "id": "lofted-freeform-shell",
+      "name": "Lofted freeform shell",
+      "summary": "A hollow product body lofted through four elliptical sections (foot, belly, shoulder, top) with a lean, shelled to an even wall with the top open and the foot closed.",
+      "teaches": "Rebuilding a freeform silhouette from parameter-driven section sketches and a loft, so width, depth, height, bulge and lean reshape the form instead of scaling it, then shelling it to a printable wall.",
+      "tags": [
+        "loft",
+        "freeform",
+        "section",
+        "ellipse",
+        "shell",
+        "silhouette",
+        "organic",
+        "product body",
+        "speaker",
+        "vase"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "audio-product",
+        "device-stand",
+        "electronics-enclosure",
+        "storage-box"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/lofted-freeform-shell/reference.json",
+      "assets": {
+        "step": "models/lofted-freeform-shell/lofted-freeform-shell.step",
+        "3mf": "models/lofted-freeform-shell/lofted-freeform-shell.3mf",
+        "preview": "models/lofted-freeform-shell/preview.png",
+        "notes": "models/lofted-freeform-shell/README.md"
+      }
+    },
+    {
+      "id": "modular-benchtop-instrument-rack",
+      "name": "Modular benchtop instrument rack",
+      "summary": "A benchtop rack of 2 to 6 bays, 60 mm apart, in a 2020 extrusion frame: printed rack mounts (one rail pair per bay, screwed to the posts' inner faces) carry swappable trays on ledges; the left rails from the second bay up each carry one storey of a shared cable channel at the rear; a removable power module for a Mean Well LRS-50 sits behind the bottom tray and slides out of the back without removing any tray. Eight printed corner brackets join the posts to the top and bottom cross beams.",
+      "teaches": "Making a modular stack parametric in its count: one rail, one duct rail and one tray are patterned by n_b, so every bay is the same part and any tray fits any bay, and only the posts' height and the top brackets follow the count. Also: giving a removable module its own path out (behind the stops, on the bottom bay's ledges, under the cable channel's lowest storey, between the rear posts and over the rear cross beam) and checking that path with every tray in place; building a shared channel from a storey on each rail.",
+      "tags": [
+        "rack",
+        "instrument rack",
+        "benchtop",
+        "bays",
+        "trays",
+        "drawer",
+        "swappable",
+        "power supply",
+        "psu",
+        "mean well",
+        "cable channel",
+        "cable duct",
+        "cable gland",
+        "2020 extrusion",
+        "corner bracket",
+        "modular",
+        "pattern",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure",
+        "organizer-system",
+        "cable-management"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/modular-benchtop-instrument-rack/reference.json",
+      "assets": {
+        "step": "models/modular-benchtop-instrument-rack/modular-benchtop-instrument-rack.step",
+        "3mf": "models/modular-benchtop-instrument-rack/modular-benchtop-instrument-rack.3mf",
+        "preview": "models/modular-benchtop-instrument-rack/preview.png",
+        "notes": "models/modular-benchtop-instrument-rack/README.md"
+      }
+    },
+    {
+      "id": "modular-drawer-unit",
+      "name": "Modular drawer unit",
+      "summary": "A stackable three-drawer unit for FDM printing: a frame with a slide rail on each side of each bay, three open-tray drawers that ride on the rails, a pull-out stop bump under each bay ceiling, bolt-on D-handles, and stacking keys that register one unit on the next.",
+      "teaches": "A multi-part sliding assembly built from a few shared parameters: the drawer is the bay less named clearances, one groove-on-rail slide gives alignment and travel, the pull-out stop is a ramped bump the drawer back wall snaps past, and every other fit is a diametral clearance from fit-test-coupon.",
+      "tags": [
+        "drawer",
+        "drawer unit",
+        "slide",
+        "rail",
+        "groove",
+        "stop",
+        "handle",
+        "stacking",
+        "key",
+        "modular",
+        "desk organizer",
+        "assembly",
+        "heat-set insert",
+        "fdm"
+      ],
+      "use_for": [
+        "organizer-system",
+        "multi-part-printed-assembly",
+        "storage-box"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/modular-drawer-unit/reference.json",
+      "assets": {
+        "step": "models/modular-drawer-unit/modular-drawer-unit.step",
+        "3mf": "models/modular-drawer-unit/modular-drawer-unit.3mf",
+        "preview": "models/modular-drawer-unit/preview.png",
+        "notes": "models/modular-drawer-unit/README.md"
+      }
+    },
+    {
+      "id": "modular-parts-sorting-conveyor",
+      "name": "Modular parts sorting conveyor",
+      "summary": "A small flat-belt conveyor that grows by bolt-on bed sections: a Drive Module with a NEMA 17 on 608 bearings turns a crowned roller; 2 to 6 identical 150 mm bed sections screw end to end on lugs; an Exit Module carries the tensioning idler, a servo diverter paddle that sweeps parts off the left edge into a Side Chute, and an End Chute for parts that ride to the end; an IR break-beam Sensor Gate clamps over the fences anywhere along the bed. Adding a section moves the whole exit end and lengthens the belt by 300 mm; the drive end never changes.",
+      "teaches": "Making a conveyor parametric in its length without touching the drive: one bed section patterned by n_s, an exit module that carries everything downstream and moves with it, and a belt length that follows from the roller centres. Also: tracking a flat belt with crowned rollers and a screw-adjusted idler in slots; a clamp-on sensor gate whose range keeps clear of the joints; checking a servo paddle at several points across its swing.",
+      "tags": [
+        "conveyor",
+        "belt conveyor",
+        "sorting",
+        "sorter",
+        "diverter",
+        "paddle",
+        "chute",
+        "flat belt",
+        "crowned roller",
+        "belt tracking",
+        "idler",
+        "tensioner",
+        "break beam",
+        "ir sensor",
+        "sensor gate",
+        "nema 17",
+        "608",
+        "hs-311",
+        "servo",
+        "modular",
+        "pattern",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly",
+        "sensor-product",
+        "test-fixture"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/modular-parts-sorting-conveyor/reference.json",
+      "assets": {
+        "step": "models/modular-parts-sorting-conveyor/modular-parts-sorting-conveyor.step",
+        "3mf": "models/modular-parts-sorting-conveyor/modular-parts-sorting-conveyor.3mf",
+        "preview": "models/modular-parts-sorting-conveyor/preview.png",
+        "notes": "models/modular-parts-sorting-conveyor/README.md"
+      }
+    },
+    {
+      "id": "motorized-camera-slider",
+      "name": "Motorized camera slider",
+      "summary": "A belt-driven camera slider on one 2020 extrusion: an MGN12 rail on the extrusion's top slot, a printed carriage on its MGN12H block with a belt clamp and a captive 1/4-20 nut, a NEMA 17 with a GT2 20 tooth pulley under a motor mount at one end, and a 608 bearing idler under a cap at the other. Both mounts clamp the extrusion's bottom slot with M3 screws into slot nuts and stand on their own feet.",
+      "teaches": "Choosing a datum so a length parameter leaves an interface alone: the motor end is X = 0, so changing travel lengthens the extrusion, rail and belt and moves only the idler end, while the motor mount stays identical. Also: a belt clamp on the carriage that sits outside the rail block's width, a static flanged idler built from a 608, and the extrusion-corner-bracket slot-nut interface reused for end mounts.",
+      "tags": [
+        "camera slider",
+        "linear motion",
+        "mgn12",
+        "linear rail",
+        "2020 extrusion",
+        "gt2 belt",
+        "nema 17",
+        "stepper",
+        "608 bearing",
+        "idler",
+        "belt clamp",
+        "1/4-20",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "device-stand"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/motorized-camera-slider/reference.json",
+      "assets": {
+        "step": "models/motorized-camera-slider/motorized-camera-slider.step",
+        "3mf": "models/motorized-camera-slider/motorized-camera-slider.3mf",
+        "preview": "models/motorized-camera-slider/preview.png",
+        "notes": "models/motorized-camera-slider/README.md"
+      }
+    },
+    {
+      "id": "motorized-display-turntable",
+      "name": "Motorized display turntable",
+      "summary": "A slow display turntable: a NEMA 17 hangs under a motor mount on two posts of the base and drives a printed 14 tooth involute pinion on its D shaft, which turns a 70 tooth gear on a hub. The hub carries a 608 bearing in its underside and rides on a printed stub axle on the base's centre column; the platter lifts off the hub, located by a spigot and turned by a drive pin.",
+      "teaches": "Stacking an assembly so the part that changes most sits on top of everything that must not move: the platter rests on the hub above the gears, so its diameter and thickness change nothing in the gear mesh, the hub or the motor mount. Also: a printed involute gear pair drawn from computed points with backlash, checked through a full tooth pitch; a bearing carried in the turning part on a fixed stub axle, loaded only through its rings.",
+      "tags": [
+        "turntable",
+        "display",
+        "gear",
+        "spur gear",
+        "involute",
+        "pinion",
+        "nema 17",
+        "stepper",
+        "608 bearing",
+        "platter",
+        "removable",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/motorized-display-turntable/reference.json",
+      "assets": {
+        "step": "models/motorized-display-turntable/motorized-display-turntable.step",
+        "3mf": "models/motorized-display-turntable/motorized-display-turntable.3mf",
+        "preview": "models/motorized-display-turntable/preview.png",
+        "notes": "models/motorized-display-turntable/README.md"
+      }
+    },
+    {
+      "id": "mug-with-swept-handle",
+      "name": "Mug with swept handle",
+      "summary": "A mug: a body revolved from a half-section with a rounded foot and a full-round lip, and an elliptical handle swept along a straight-spline-straight path, joined and blended into the body with a fillet that rebuilds at every diameter from 70 to 95 mm.",
+      "teaches": "A swept handle blended into a revolved body so the blend survives a diameter change: build with the handle's side of the wall at X = 0 (the body's axis at -R through a revolve axis given by expressions) so the handle and both blend edges never move, pick each blend edge at a point that lies on it at every diameter (the top of the joint on the mid-plane), then move the finished part +R; tangent straight runs at the path's ends so the section starts square to the wall.",
+      "tags": [
+        "mug",
+        "cup",
+        "handle",
+        "sweep",
+        "spline",
+        "blend",
+        "fillet",
+        "revolve",
+        "lip",
+        "drinkware",
+        "fdm"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/mug-with-swept-handle/reference.json",
+      "assets": {
+        "step": "models/mug-with-swept-handle/mug-with-swept-handle.step",
+        "3mf": "models/mug-with-swept-handle/mug-with-swept-handle.3mf",
+        "preview": "models/mug-with-swept-handle/preview.png",
+        "notes": "models/mug-with-swept-handle/README.md"
+      }
+    },
+    {
+      "id": "nema17-planetary-gearbox",
+      "name": "NEMA 17 planetary gearbox",
+      "summary": "A printed single-stage planetary gearbox on the face of a NEMA 17: the housing takes the motor's pilot and four M3 screws and has a 60 tooth ring gear cut inside it; a sun on the motor's D shaft drives three planets on pins pressed into a carrier, whose output stub runs in a 608 seated in the output cover. The sun's tooth count sets the ratio (4.33, 3.5 or 3:1) without changing the housing or the cover.",
+      "teaches": "Making a gear ratio a real parameter: each gear is one tooth drawn from involute expressions of its tooth count, extruded and patterned that many times, so the sun's teeth drive the planets' teeth, the planet orbit and the carrier's pin circle, while the ring, the motor flange and the cover stay identical. Also: the three conditions for three equally spaced planets (sun + ring teeth divisible by 3, ring - sun even, a tooth or gap of the sun facing each planet as the planets' tooth count is odd or even), and checking the mesh through a tooth pitch with each gear turned by its own ratio.",
+      "tags": [
+        "gearbox",
+        "planetary",
+        "epicyclic",
+        "sun gear",
+        "planet gear",
+        "ring gear",
+        "internal gear",
+        "involute",
+        "gear ratio",
+        "nema 17",
+        "stepper",
+        "608 bearing",
+        "carrier",
+        "reduction",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/nema17-planetary-gearbox/reference.json",
+      "assets": {
+        "step": "models/nema17-planetary-gearbox/nema17-planetary-gearbox.step",
+        "3mf": "models/nema17-planetary-gearbox/nema17-planetary-gearbox.3mf",
+        "preview": "models/nema17-planetary-gearbox/preview.png",
+        "notes": "models/nema17-planetary-gearbox/README.md"
+      }
+    },
+    {
+      "id": "offset-cap-pod",
+      "name": "Offset-cap pod",
+      "summary": "A single-body shape study: an 80 x 52 mm elliptic base rising 24 mm to a flat 48 x 28 mm elliptic cap that is shifted along the short axis without turning, lofted through three ellipses.",
+      "teaches": "Shifting the top of a lofted body sideways without denting the flanks or moving the base: three section ellipses, the middle one placed along the straight path from base to cap, so the flanks stay convex and lean in at every offset.",
+      "tags": [
+        "loft",
+        "ellipse",
+        "offset",
+        "pod",
+        "cap",
+        "flank",
+        "organic",
+        "section",
+        "shape study",
+        "zebra",
+        "overhang"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "organic-shape-study"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/offset-cap-pod/reference.json",
+      "assets": {
+        "step": "models/offset-cap-pod/offset-cap-pod.step",
+        "3mf": "models/offset-cap-pod/offset-cap-pod.3mf",
+        "preview": "models/offset-cap-pod/preview.png",
+        "notes": "models/offset-cap-pod/README.md"
+      }
+    },
+    {
+      "id": "oval-to-round-collar",
+      "name": "Oval-to-round collar",
+      "summary": "A 28 mm solid collar lofted from a 72 x 43 mm oval base to a 30 mm round top face, with no bore or wall.",
+      "teaches": "Widening an oval base without twisting the transition or moving the round top: a two-section loft between centred, axis-aligned sections that start at the same angle, with a section-area check that proves every intermediate section is an untwisted ellipse.",
+      "tags": [
+        "loft",
+        "transition",
+        "oval",
+        "ellipse",
+        "circle",
+        "collar",
+        "adapter",
+        "organic",
+        "shape study",
+        "twist"
+      ],
+      "use_for": [
+        "organic-shape-study",
+        "replacement-part",
+        "device-stand"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/oval-to-round-collar/reference.json",
+      "assets": {
+        "step": "models/oval-to-round-collar/oval-to-round-collar.step",
+        "3mf": "models/oval-to-round-collar/oval-to-round-collar.3mf",
+        "preview": "models/oval-to-round-collar/preview.png",
+        "notes": "models/oval-to-round-collar/README.md"
+      }
+    },
+    {
+      "id": "over-ear-headphones",
+      "name": "Over-ear headphones",
+      "summary": "Over-ear headphones in nine printed part types: a headband arc, two yoke-sliders that slide in the band ends and clamp with an M3 screw, two cups that swivel on the yoke, two driver retainer rings and two replaceable TPU pads, around two purchased 40 mm drivers.",
+      "teaches": "Fitting a product to a human body: head breadth, ear length and ear breadth are named parameters, so the headband arc, slider reach and cup position follow the head while the cups, pads and driver mounts keep their shape. Also a cup swivel pose, a driver pocket with a screwed retainer, and a pad that clips into a rim groove.",
+      "tags": [
+        "headphones",
+        "over-ear",
+        "headband",
+        "slider",
+        "yoke",
+        "swivel",
+        "ear cup",
+        "pad",
+        "driver",
+        "40 mm",
+        "anthropometry",
+        "head width",
+        "ear size",
+        "heat-set insert",
+        "exploded",
+        "assembly",
+        "TPU"
+      ],
+      "use_for": [
+        "wearable-product",
+        "audio-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/over-ear-headphones/reference.json",
+      "assets": {
+        "step": "models/over-ear-headphones/over-ear-headphones.step",
+        "3mf": "models/over-ear-headphones/over-ear-headphones.3mf",
+        "preview": "models/over-ear-headphones/preview.png",
+        "notes": "models/over-ear-headphones/README.md"
+      }
+    },
+    {
+      "id": "parametric-planter-with-reservoir",
+      "name": "Parametric planter with reservoir",
+      "summary": "A self-watering planter: a tapered outer pot that holds the water, an inner planting pot that nests in it, a wick sleeve through the inner floor, and a fill tower with a float whose flag shows the water level in a window above the rim.",
+      "teaches": "Building a nested multi-part assembly from revolved half-sections that share one taper, so a single clearance separates the parts; building off-axis parts on the axis and moving them out with an expression; a sealed ring-cavity float whose buoyancy is checked from a derived volume; and the interference sweep that finds which parameter pairs must be kept apart.",
+      "tags": [
+        "planter",
+        "self-watering",
+        "reservoir",
+        "wick",
+        "float",
+        "level gauge",
+        "nested pots",
+        "taper",
+        "revolve",
+        "half-section",
+        "fill tube",
+        "overflow",
+        "watertight",
+        "petg",
+        "fdm"
+      ],
+      "use_for": [
+        "planter",
+        "multi-part-printed-assembly",
+        "freeform-product-shell"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/parametric-planter-with-reservoir/reference.json",
+      "assets": {
+        "step": "models/parametric-planter-with-reservoir/parametric-planter-with-reservoir.step",
+        "3mf": "models/parametric-planter-with-reservoir/parametric-planter-with-reservoir.3mf",
+        "preview": "models/parametric-planter-with-reservoir/preview.png",
+        "notes": "models/parametric-planter-with-reservoir/README.md"
+      }
+    },
+    {
+      "id": "pegboard-hook",
+      "name": "Pegboard hook",
+      "summary": "A printed hook for standard 1/4 in pegboard (1/4 in holes on a 1 in grid): a top pin that hooks behind the board, straight pegs below it, and an angled arm whose reach and angle are parameters.",
+      "teaches": "A pegboard interface from the board's published grid: pin diameter = hole - fit clearance, pins patterned down the 1 in pitch with a parameter count, and round pins cut flat to the part's width so a 3D hook prints on its side with no supports.",
+      "tags": [
+        "pegboard",
+        "pegboard hook",
+        "1/4 inch pegboard",
+        "tool wall",
+        "hook",
+        "garage",
+        "workshop",
+        "organizer",
+        "fdm",
+        "print on side"
+      ],
+      "use_for": [
+        "organizer-system",
+        "wall-mount"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/pegboard-hook/reference.json",
+      "assets": {
+        "step": "models/pegboard-hook/pegboard-hook.step",
+        "3mf": "models/pegboard-hook/pegboard-hook.3mf",
+        "preview": "models/pegboard-hook/preview.png",
+        "notes": "models/pegboard-hook/README.md"
+      }
+    },
+    {
+      "id": "peristaltic-dosing-pump",
+      "name": "Peristaltic dosing pump",
+      "summary": "A small peristaltic pump: a NEMA 17 under a printed mount, a three-roller rotor on its shaft (each roller two 623 bearings on an M3 x 16 axle between a disc and a cap), a removable tubing cassette located on the mount by two pegs and held by two screws, and a separate box for an UNO-format controller with a stepper shield.",
+      "teaches": "Keeping a purchased-part interface fixed while a consumable changes size: the motor mount, the rotor and the cassette's pegs and screws are driven by the motor and the rotor alone, and only the cassette's track radius and band follow the tube, so a new tube size is a new cassette. Also: a cassette that lifts straight off because every rotor part stays inside its lips' radius.",
+      "tags": [
+        "peristaltic pump",
+        "dosing pump",
+        "pump",
+        "tubing",
+        "silicone tube",
+        "cassette",
+        "removable",
+        "rotor",
+        "rollers",
+        "623 bearing",
+        "nema 17",
+        "stepper",
+        "arduino uno",
+        "controller box",
+        "motor mount",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/peristaltic-dosing-pump/reference.json",
+      "assets": {
+        "step": "models/peristaltic-dosing-pump/peristaltic-dosing-pump.step",
+        "3mf": "models/peristaltic-dosing-pump/peristaltic-dosing-pump.3mf",
+        "preview": "models/peristaltic-dosing-pump/preview.png",
+        "notes": "models/peristaltic-dosing-pump/README.md"
+      }
+    },
+    {
+      "id": "pi-timelapse-camera-pod",
+      "name": "Pi timelapse camera pod",
+      "summary": "A tripod-mounted timelapse camera: a Raspberry Pi Zero 2 W in a two-part enclosure and a Raspberry Pi Camera Module 3 in a two-part carrier, both screwed to a tripod plate with a captive 1/4-20 nut. The ribbon drops from the camera and runs back into the Pi through a slot in the enclosure's end wall.",
+      "teaches": "Building an assembly on one datum part so a master dimension survives changes elsewhere: the tripod plate carries the camera carrier and the enclosure separately, so the lens centreline depends only on lens_z and the carrier, and moving the Pi (standoff_h) changes only the enclosure and the ribbon's path. Each board is located on pins through its own holes and trapped by posts on the part that closes over it.",
+      "tags": [
+        "raspberry pi",
+        "pi zero 2 w",
+        "camera module 3",
+        "timelapse",
+        "tripod",
+        "1/4-20",
+        "captive nut",
+        "ribbon cable",
+        "locating pins",
+        "heat-set insert",
+        "M3",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/pi-timelapse-camera-pod/reference.json",
+      "assets": {
+        "step": "models/pi-timelapse-camera-pod/pi-timelapse-camera-pod.step",
+        "3mf": "models/pi-timelapse-camera-pod/pi-timelapse-camera-pod.3mf",
+        "preview": "models/pi-timelapse-camera-pod/preview.png",
+        "notes": "models/pi-timelapse-camera-pod/README.md"
+      }
+    },
+    {
+      "id": "quick-change-pcb-test-fixture",
+      "name": "Quick-change PCB test fixture",
+      "summary": "A bench fixture that holds a small PCB and presses four spring probes onto its test pads, in four printed parts: a base (the fixed datum) with a pocket, two locating pegs and four stop pads; a board nest that swaps with the board; a probe plate that swaps with the board and holds the pogo pins; and a clamp frame that screws the plate down. Reference bodies show the board, its pads and the probes at their working compression.",
+      "teaches": "Aligning electrical contacts across removable assemblies: every board-specific feature (pocket size and depth, probe positions) lives in two swappable parts with fixed outsides, so the base never changes; the pads and probes share the same parameters, the probe plate rests on stop pads whose height is derived from the probe's travel, and a written error budget (pad radius against stacked clearances) says whether every probe lands on its pad.",
+      "tags": [
+        "test fixture",
+        "pogo pin",
+        "spring probe",
+        "pcb",
+        "board nest",
+        "jig",
+        "bed of nails",
+        "probe plate",
+        "clamp",
+        "swappable",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "error budget"
+      ],
+      "use_for": [
+        "test-fixture",
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/quick-change-pcb-test-fixture/reference.json",
+      "assets": {
+        "step": "models/quick-change-pcb-test-fixture/quick-change-pcb-test-fixture.step",
+        "3mf": "models/quick-change-pcb-test-fixture/quick-change-pcb-test-fixture.3mf",
+        "preview": "models/quick-change-pcb-test-fixture/preview.png",
+        "notes": "models/quick-change-pcb-test-fixture/README.md"
+      }
+    },
+    {
+      "id": "raspberry-pi-4-case-with-fan",
+      "name": "Raspberry Pi 4 case with fan",
+      "summary": "A four-part printed case for a Raspberry Pi 4 Model B, extended from electronics-enclosure: a base with locating pins and connector cutouts, a lid whose posts trap the board, a 30 mm fan seated over the SoC under a screwed-on grille guard, and a light pipe that brings the power and activity LEDs up through the lid. M3 screws and inserts only.",
+      "teaches": "Keeping location and retention apart in an electronics case: pins on the standoffs locate the board through its own holes, posts under the lid trap it, a pocket locates the fan and a guard traps it, and a flange traps the light pipe, so the board itself needs no screws.",
+      "tags": [
+        "raspberry pi",
+        "pi 4",
+        "enclosure",
+        "fan",
+        "30 mm fan",
+        "fan guard",
+        "light pipe",
+        "locating pins",
+        "heat-set insert",
+        "M3",
+        "assembly",
+        "exploded",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/raspberry-pi-4-case-with-fan/reference.json",
+      "assets": {
+        "step": "models/raspberry-pi-4-case-with-fan/raspberry-pi-4-case-with-fan.step",
+        "3mf": "models/raspberry-pi-4-case-with-fan/raspberry-pi-4-case-with-fan.3mf",
+        "preview": "models/raspberry-pi-4-case-with-fan/preview.png",
+        "notes": "models/raspberry-pi-4-case-with-fan/README.md"
+      }
+    },
+    {
+      "id": "ratchet-cable-winch",
+      "name": "Ratchet cable winch",
+      "summary": "A hand-cranked cable winch: a printed spool with an integral ratchet wheel on a printed shaft in two 608 bearings, held by a pawl on an M3 pivot that a cited compression spring keeps in the teeth; pressing the pawl's lever swings it clear to let the drum unwind.",
+      "teaches": "A ratchet wheel cut as one tooth gap patterned N times (solid.pattern.circular of the cut, count from a parameter) and a pawl derived from the same tooth so it seats on the locking face at every tooth count; the pivot placed above the top of the locking face so the face's push turns the pawl further in (self-engaging); a release lever that swings the pawl clear of the tip circle.",
+      "tags": [
+        "winch",
+        "ratchet",
+        "pawl",
+        "ratchet wheel",
+        "release lever",
+        "spool",
+        "drum",
+        "cable",
+        "compression spring",
+        "608 bearing",
+        "d-shaft",
+        "crank",
+        "mechanism",
+        "poses",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/ratchet-cable-winch/reference.json",
+      "assets": {
+        "step": "models/ratchet-cable-winch/ratchet-cable-winch.step",
+        "3mf": "models/ratchet-cable-winch/ratchet-cable-winch.3mf",
+        "preview": "models/ratchet-cable-winch/preview.png",
+        "notes": "models/ratchet-cable-winch/README.md"
+      }
+    },
+    {
+      "id": "removable-aa-battery-cartridge",
+      "name": "Removable AA battery cartridge",
+      "summary": "A service module: a printed cartridge carrying an MPD SBH-321AS enclosed 2 x AA holder slides into a printed bay built into a product, on two keyed rails of different sizes and heights so it goes in only one way; a hook on a cantilever tongue latches behind the bay's lip, and pressing the tongue's fingertip pad, which stands out of the mouth, releases it.",
+      "teaches": "A module that goes in only one way and comes out without opening the product: asymmetric rails (different widths at different heights) that block every wrong orientation, a cantilever latch whose hook catches a lip just inside the mouth and whose pad stands out of it, and every feature at the mouth set from the mouth, so the module's depth can change without moving the insertion axis or the latch.",
+      "tags": [
+        "battery",
+        "aa",
+        "cartridge",
+        "battery holder",
+        "service module",
+        "drawer",
+        "rails",
+        "keyed",
+        "poka-yoke",
+        "latch",
+        "cantilever",
+        "snap",
+        "slide in",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/removable-aa-battery-cartridge/reference.json",
+      "assets": {
+        "step": "models/removable-aa-battery-cartridge/removable-aa-battery-cartridge.step",
+        "3mf": "models/removable-aa-battery-cartridge/removable-aa-battery-cartridge.3mf",
+        "preview": "models/removable-aa-battery-cartridge/preview.png",
+        "notes": "models/removable-aa-battery-cartridge/README.md"
+      }
+    },
+    {
+      "id": "replaceable-snap-clip",
+      "name": "Replaceable snap clip",
+      "summary": "Two printed shell walls joined at a seam by a separate printed clip that straddles a rib split across the seam, snaps into a notch in each half, and comes off when a small screwdriver is pushed through a slot in each wall; the clip is the part that wears and gets replaced.",
+      "teaches": "Making the snap fit a separate, sacrificial part: the clip's legs do all the bending, its bridge rests on the rib as the stop, square hooks under the notch ceilings keep it on, the rib halves pressing on its legs keep the seam shut, and a tool slot through each wall opens under a hook's ramp so a flat blade pushed in from outside bends the leg out; leg strain is a derived parameter.",
+      "tags": [
+        "snap fit",
+        "clip",
+        "sacrificial clip",
+        "replaceable",
+        "tool release",
+        "release slot",
+        "cantilever",
+        "hook",
+        "seam",
+        "split shell",
+        "joinery",
+        "print bed too small",
+        "print orientation"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure",
+        "storage-box",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/replaceable-snap-clip/reference.json",
+      "assets": {
+        "step": "models/replaceable-snap-clip/replaceable-snap-clip.step",
+        "3mf": "models/replaceable-snap-clip/replaceable-snap-clip.3mf",
+        "preview": "models/replaceable-snap-clip/preview.png",
+        "notes": "models/replaceable-snap-clip/README.md"
+      }
+    },
+    {
+      "id": "round-peg-and-slotted-locator",
+      "name": "Round peg and slotted locator",
+      "summary": "Two printed parts meet at a flat seam and are located by two round pegs on one part: the other part has a round hole for the first peg, which sets its position, and a slot for the second, which stops rotation but lets that peg sit up to 1 mm either side of its nominal place, so a spacing error in the print doesn't make the pegs bind.",
+      "teaches": "Locating two printed parts exactly once: one round hole fixes X and Y, and a slot along the line between the pegs fixes only rotation. Two round holes would fix the position twice, and any printed spacing error then shows up as binding. Also: sizing the slot's length to the spacing error you expect, giving pegs a lead-in, and leaving the holes deeper than the pegs.",
+      "tags": [
+        "joinery",
+        "joint",
+        "locating pin",
+        "dowel",
+        "peg",
+        "slot",
+        "slotted hole",
+        "kinematic",
+        "over-constraint",
+        "alignment",
+        "split part",
+        "seam",
+        "registration",
+        "print bed too small",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/round-peg-and-slotted-locator/reference.json",
+      "assets": {
+        "step": "models/round-peg-and-slotted-locator/round-peg-and-slotted-locator.step",
+        "3mf": "models/round-peg-and-slotted-locator/round-peg-and-slotted-locator.3mf",
+        "preview": "models/round-peg-and-slotted-locator/preview.png",
+        "notes": "models/round-peg-and-slotted-locator/README.md"
+      }
+    },
+    {
+      "id": "s-curve-handle",
+      "name": "S-curve handle",
+      "summary": "A 12 mm round grip swept along a planar S path whose ends are 125 mm apart and leave along the span line; one control, sweep_offset, sets how far the S swings to each side.",
+      "teaches": "Deepening an S sweep while its ends, end tangents and grip stay fixed: a six-point cubic B-spline path whose inner control points carry all of the offset, so the whole S scales sideways, its crests land exactly on the parameter (inner offset = 169/72 of it) and its bends can't gain a reversal.",
+      "tags": [
+        "handle",
+        "grip",
+        "s-curve",
+        "sweep",
+        "spline",
+        "b-spline",
+        "control point",
+        "organic",
+        "shape study",
+        "curvature comb"
+      ],
+      "use_for": [
+        "organic-shape-study",
+        "freeform-product-shell"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/s-curve-handle/reference.json",
+      "assets": {
+        "step": "models/s-curve-handle/s-curve-handle.step",
+        "3mf": "models/s-curve-handle/s-curve-handle.3mf",
+        "preview": "models/s-curve-handle/preview.png",
+        "notes": "models/s-curve-handle/README.md"
+      }
+    },
+    {
+      "id": "saddle-rest",
+      "name": "Saddle rest",
+      "summary": "A 100 x 44 mm rest on a flat base: three lofted cross-sections, each upright sides under a soft arch, high at both ends and lowered at the middle, so the top dips along the length and arches across it.",
+      "teaches": "Deepening a lofted saddle without moving its ends, footprint or base: build three sections that are the same outline lowered by saddle_depth at the middle, so every point of the loft runs along one parabola, and pin the arch with connectors so the loft pairs its points by the same fraction on every section.",
+      "tags": [
+        "saddle",
+        "rest",
+        "cradle",
+        "loft",
+        "connectors",
+        "arch",
+        "bezier",
+        "organic",
+        "shape study",
+        "dip"
+      ],
+      "use_for": [
+        "organic-shape-study",
+        "freeform-product-shell"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/saddle-rest/reference.json",
+      "assets": {
+        "step": "models/saddle-rest/saddle-rest.step",
+        "3mf": "models/saddle-rest/saddle-rest.3mf",
+        "preview": "models/saddle-rest/preview.png",
+        "notes": "models/saddle-rest/README.md"
+      }
+    },
+    {
+      "id": "scissor-lift-platform",
+      "name": "Scissor lift platform",
+      "summary": "A single-stage scissor lift: two pairs of crossed links, fixed pivots on the Base and the Platform at one end, sliding pivots on two sliders running in slots at the other, raised by turning an M5 rod with a knob. The Platform rises from 45 to 112 mm (pivots, 120 mm links) over a 47 mm stroke.",
+      "teaches": "Driving a scissor's height through its span: with links of length L at angle th, the sliding pivots sit at L cos th and the top pivots L sin th higher, so one angle parameter places every part, and the slots are derived as long as the stroke L (cos th_low - cos th_high) plus the slider. The two link planes are offset by a link's thickness and a gap, and each end pivot's partner part sits in the other link's plane where that link never reaches.",
+      "tags": [
+        "scissor lift",
+        "lab jack",
+        "lift table",
+        "linkage",
+        "crossed links",
+        "slider",
+        "lead screw",
+        "m5",
+        "knob",
+        "mechanism",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "device-stand",
+        "test-fixture"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/scissor-lift-platform/reference.json",
+      "assets": {
+        "step": "models/scissor-lift-platform/scissor-lift-platform.step",
+        "3mf": "models/scissor-lift-platform/scissor-lift-platform.3mf",
+        "preview": "models/scissor-lift-platform/preview.png",
+        "notes": "models/scissor-lift-platform/README.md"
+      }
+    },
+    {
+      "id": "screw-and-insert-bosses",
+      "name": "Screw and insert bosses",
+      "summary": "A base with two printed bosses clamped to a lid by M3 socket head screws: one boss takes a brass heat-set insert, the other a screw threaded straight into a pilot hole. The lid has ISO 273 clearance holes with ISO 4762 counterbores.",
+      "teaches": "Sizing printed screw joints from real hardware: boss and hole from the insert maker's table, clearance and counterbore from the screw standard, hole depths derived from the screw length so the screw never bottoms out, and real standard screws seated by joints that follow the holes.",
+      "tags": [
+        "M3",
+        "heat-set insert",
+        "threaded insert",
+        "screw boss",
+        "pilot hole",
+        "counterbore",
+        "clearance hole",
+        "ISO 4762",
+        "ISO 273",
+        "fastener"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "storage-box",
+        "hinged-box",
+        "wall-mount",
+        "device-stand",
+        "audio-product",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/screw-and-insert-bosses/reference.json",
+      "assets": {
+        "step": "models/screw-and-insert-bosses/screw-and-insert-bosses.step",
+        "3mf": "models/screw-and-insert-bosses/screw-and-insert-bosses.3mf",
+        "preview": "models/screw-and-insert-bosses/preview.png",
+        "notes": "models/screw-and-insert-bosses/README.md"
+      }
+    },
+    {
+      "id": "screw-top-jar",
+      "name": "Screw-top jar",
+      "summary": "A round jar with a threaded neck and a screw-on lid whose internal thread clears the jar's by one named clearance on every thread surface.",
+      "teaches": "A printable thread as a trapezoid tooth section swept up a helix (solid.coil from a sketch), with the mating thread derived from the same section moved out by a clearance and started half a pitch up so it always sits mid-groove.",
+      "tags": [
+        "jar",
+        "lid",
+        "thread",
+        "screw thread",
+        "helix",
+        "coil",
+        "trapezoidal thread",
+        "clearance",
+        "revolve",
+        "fdm"
+      ],
+      "use_for": [
+        "screw-top-container",
+        "multi-part-printed-assembly",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/screw-top-jar/reference.json",
+      "assets": {
+        "step": "models/screw-top-jar/screw-top-jar.step",
+        "3mf": "models/screw-top-jar/screw-top-jar.3mf",
+        "preview": "models/screw-top-jar/preview.png",
+        "notes": "models/screw-top-jar/README.md"
+      }
+    },
+    {
+      "id": "sectioned-instrument-housing",
+      "name": "Sectioned instrument housing",
+      "summary": "A long instrument housing printed as two sections that meet at a stepped lap seam, located by a round peg and a slotted peg, with a dovetail service panel that slides out of Section B's closed end and is held by one M3 screw. The length is one parameter: the seam stays at the middle, the panel stays at the end, and the length test checks that the pegs still align, the panel still comes out and the outline stays a clean box.",
+      "teaches": "Building a long part from joints that are each placed from the feature they serve, not from a fixed origin: the pegs are placed from the seam, the panel and its groove from the end, so changing the length moves each joint with its own reference and nothing drifts out of line. Also: a proof that the parametric change kept the joints working (alignment, a swept removal envelope and the outer outline at three lengths), and print faces marked in each section's own frame so they hold at any length.",
+      "tags": [
+        "joinery",
+        "housing",
+        "instrument housing",
+        "enclosure",
+        "sectioned",
+        "split print",
+        "long part",
+        "printed in sections",
+        "stepped seam",
+        "lap seam",
+        "pegs",
+        "locating pegs",
+        "dovetail",
+        "service panel",
+        "access panel",
+        "proof build",
+        "length test",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/sectioned-instrument-housing/reference.json",
+      "assets": {
+        "step": "models/sectioned-instrument-housing/sectioned-instrument-housing.step",
+        "3mf": "models/sectioned-instrument-housing/sectioned-instrument-housing.3mf",
+        "preview": "models/sectioned-instrument-housing/preview.png",
+        "notes": "models/sectioned-instrument-housing/README.md"
+      }
+    },
+    {
+      "id": "self-centering-bench-gripper",
+      "name": "Self-centering bench gripper",
+      "summary": "A hand-turned self-centering gripper: a printed 20 tooth pinion between two opposed printed racks that slide on the floor of a screwed housing, each rack carrying a post up through a cover slot to a replaceable jaw pad, and a knob under the housing that turns the pinion through a hex.",
+      "teaches": "Keeping two moving parts synchronised and centred by driving both from one gear: the pinion axis is the datum, rack A at +Y and rack B (rack A turned half a turn) at -Y move equal and opposite, so the pad faces stay at -opening/2 and +opening/2; the pinion's drawn angle follows the opening so the teeth are always drawn in mesh. Also: an involute pinion and rack drawn as parametric polylines from the standard basic rack, and backlash checked with inspect.clearance at many openings.",
+      "tags": [
+        "gripper",
+        "self-centering",
+        "vise",
+        "rack and pinion",
+        "spur gear",
+        "involute",
+        "module 1.5",
+        "jaw pads",
+        "linear motion",
+        "synchronised motion",
+        "hex drive",
+        "knob",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "test-fixture"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/self-centering-bench-gripper/reference.json",
+      "assets": {
+        "step": "models/self-centering-bench-gripper/self-centering-bench-gripper.step",
+        "3mf": "models/self-centering-bench-gripper/self-centering-bench-gripper.3mf",
+        "preview": "models/self-centering-bench-gripper/preview.png",
+        "notes": "models/self-centering-bench-gripper/README.md"
+      }
+    },
+    {
+      "id": "servo-parallel-jaw-gripper",
+      "name": "Servo parallel-jaw gripper",
+      "summary": "A servo parallel-jaw gripper: a Hitec HS-311 standard servo hangs under a printed palm and turns a module 1 gear whose arm is one link of a parallelogram four-bar; an equal idler gear turns the other side's parallelogram the other way, so two jaws pinned to the links' far ends close from 50 mm to 4 mm with their faces parallel. Printed posts on the palm stop the links at both ends of the travel.",
+      "teaches": "Keeping a jaw parallel by mounting it on a parallelogram four-bar (two equal links on two pivots a fixed distance apart, the jaw pinned across their far ends), and driving two mirrored parallelograms from one servo through a pair of equal gears; every pose comes from one gap parameter through an asin expression, and the motion limits are printed posts placed from the same expressions, so each limit is a touch, not a guess.",
+      "tags": [
+        "gripper",
+        "parallel jaw",
+        "end effector",
+        "robot arm",
+        "four-bar",
+        "parallelogram linkage",
+        "servo",
+        "HS-311",
+        "spur gears",
+        "gear pair",
+        "motion limits",
+        "travel stop",
+        "mechanism",
+        "poses",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/servo-parallel-jaw-gripper/reference.json",
+      "assets": {
+        "step": "models/servo-parallel-jaw-gripper/servo-parallel-jaw-gripper.step",
+        "3mf": "models/servo-parallel-jaw-gripper/servo-parallel-jaw-gripper.3mf",
+        "preview": "models/servo-parallel-jaw-gripper/preview.png",
+        "notes": "models/servo-parallel-jaw-gripper/README.md"
+      }
+    },
+    {
+      "id": "sliding-dovetail-with-removable-stop",
+      "name": "Sliding dovetail with removable stop",
+      "summary": "A Panel slides into a Base along a dovetail groove to the groove's blind end, and a Stop screwed into a pocket across the open end keeps it from sliding out in use; take the Stop out and the Panel slides out the way it came. The space the Panel sweeps through on its way in is modelled as an envelope and checked against both parts.",
+      "teaches": "Designing a sliding joint by the path, not only the final pose: the Panel's cross-section swept along its travel is an envelope that must clear the Base and meet only the Stop. Also: a dovetail whose tongue follows the groove's flanks a set gap inside, a plate that floats so only the flanks bear, and a removable stop located by a pocket and held by one screw whose counterbore depth tracks the groove depth.",
+      "tags": [
+        "joinery",
+        "joint",
+        "dovetail",
+        "sliding dovetail",
+        "slide",
+        "rail",
+        "service panel",
+        "access panel",
+        "stop",
+        "removable",
+        "swept envelope",
+        "clearance envelope",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure",
+        "storage-box"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/sliding-dovetail-with-removable-stop/reference.json",
+      "assets": {
+        "step": "models/sliding-dovetail-with-removable-stop/sliding-dovetail-with-removable-stop.step",
+        "3mf": "models/sliding-dovetail-with-removable-stop/sliding-dovetail-with-removable-stop.3mf",
+        "preview": "models/sliding-dovetail-with-removable-stop/preview.png",
+        "notes": "models/sliding-dovetail-with-removable-stop/README.md"
+      }
+    },
+    {
+      "id": "smart-sensor-node",
+      "name": "Smart sensor node",
+      "summary": "A wall-mounted battery sensor node in four printed parts: a wall plate with two keyholes and a tongue, an enclosure with a sensor window and vents that is pushed onto the tongue and screwed from below, a board carrier for an ESP32-DevKitC V4, and a battery door that holds a 2 x AA holder.",
+      "teaches": "Building an electronics enclosure around bought parts that have no mounting holes: the board is located by its own header bodies and pins (slots open at one end, rails with lips, a stop), the holder by a frame, and each joint separates location (tongue and pocket, rails, lip) from retention (one screw, the door, two screws), with the assembly paths checked as well as the final positions.",
+      "tags": [
+        "sensor node",
+        "esp32",
+        "devkitc",
+        "iot",
+        "enclosure",
+        "battery door",
+        "2xaa",
+        "keyhole",
+        "wall mount",
+        "vents",
+        "assembly",
+        "exploded"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "wall-mount",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/smart-sensor-node/reference.json",
+      "assets": {
+        "step": "models/smart-sensor-node/smart-sensor-node.step",
+        "3mf": "models/smart-sensor-node/smart-sensor-node.3mf",
+        "preview": "models/smart-sensor-node/preview.png",
+        "notes": "models/smart-sensor-node/README.md"
+      }
+    },
+    {
+      "id": "snap-fit-latch",
+      "name": "Snap-fit latch",
+      "summary": "A cantilever snap-fit arm on a printed base that clips a lid panel down onto two travel stops, with the lead-in, retention face and stop as separate, separately driven features.",
+      "teaches": "Designing a printed cantilever snap fit from its parts: one fully defined arm-and-hook profile whose lead-in angle, retention angle, undercut and land are parameters; a slot clearance and axial play taken from the fit-test-coupon; travel stops that carry the closing load instead of the hook; a release path behind the arm; and a print orientation that keeps the arm's length in the layers.",
+      "tags": [
+        "snap fit",
+        "cantilever",
+        "hook",
+        "latch",
+        "lead-in",
+        "retention angle",
+        "undercut",
+        "travel stop",
+        "clip",
+        "releasable",
+        "print orientation"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "storage-box",
+        "hinged-box",
+        "electronics-enclosure",
+        "organizer-system",
+        "replacement-part",
+        "audio-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/snap-fit-latch/reference.json",
+      "assets": {
+        "step": "models/snap-fit-latch/snap-fit-latch.step",
+        "3mf": "models/snap-fit-latch/snap-fit-latch.3mf",
+        "preview": "models/snap-fit-latch/preview.png",
+        "notes": "models/snap-fit-latch/README.md"
+      }
+    },
+    {
+      "id": "soft-dial",
+      "name": "Soft dial",
+      "summary": "A 56 mm maximum-diameter, 19 mm high dial on a 48 mm flat base, revolved from one half-profile with a base corner arc and a single Bezier shoulder that rises into the crown.",
+      "teaches": "Raising a domed top without moving the base or the maximum diameter: put the crown in the revolved profile (a G1 corner arc into one convex cubic Bezier) instead of a giant edge fillet, so the shoulder cannot pinch as the crown height changes.",
+      "tags": [
+        "dial",
+        "knob",
+        "dome",
+        "revolve",
+        "profile",
+        "bezier",
+        "organic",
+        "shape study",
+        "crown"
+      ],
+      "use_for": [
+        "organic-shape-study",
+        "replacement-part",
+        "audio-product"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/soft-dial/reference.json",
+      "assets": {
+        "step": "models/soft-dial/soft-dial.step",
+        "3mf": "models/soft-dial/soft-dial.3mf",
+        "preview": "models/soft-dial/preview.png",
+        "notes": "models/soft-dial/README.md"
+      }
+    },
+    {
+      "id": "soft-square-to-round-lamp-diffuser",
+      "name": "Soft-square-to-round lamp diffuser",
+      "summary": "A printed pendant lamp diffuser whose rounded-square opening blends into a circular mounting collar, built in a curvature-continuous (G2) version to print and a tangent-only (G1) study beside it, hung by three M3 screws from a printed plate clamped on an E27 lampholder.",
+      "teaches": "Blending two unlike profiles without a kink: a circle drawn as eight arcs whose joints match the rounded square's, lofted with end continuity g1 or g2 into straight collar and rim walls, with G2 corners made from degree-5 Bezier control points fixed by expressions; and measuring the seams (inspect.continuity) instead of trusting the zebra picture.",
+      "tags": [
+        "loft",
+        "freeform",
+        "transition",
+        "square to round",
+        "G1",
+        "G2",
+        "tangent",
+        "curvature continuous",
+        "zebra",
+        "continuity",
+        "diffuser",
+        "lamp",
+        "pendant",
+        "E27",
+        "Bezier"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/soft-square-to-round-lamp-diffuser/reference.json",
+      "assets": {
+        "step": "models/soft-square-to-round-lamp-diffuser/soft-square-to-round-lamp-diffuser.step",
+        "3mf": "models/soft-square-to-round-lamp-diffuser/soft-square-to-round-lamp-diffuser.3mf",
+        "preview": "models/soft-square-to-round-lamp-diffuser/preview.png",
+        "notes": "models/soft-square-to-round-lamp-diffuser/README.md"
+      }
+    },
+    {
+      "id": "speaker-driver-mount",
+      "name": "Speaker driver mount",
+      "summary": "A square baffle that carries a purchased full-range speaker driver: a flush recess for the square flange, a round cutout, and four heat-set insert bosses behind the baffle on the driver's bolt circle. A driver envelope body shows fit and clearance.",
+      "teaches": "Mounting a purchased driver from its datasheet: cutout, bolt circle, flange recess and screw positions are all parameters, the bosses and hole depths are derived from the flange thickness, and an envelope body of the driver is checked for interference.",
+      "tags": [
+        "speaker",
+        "driver",
+        "baffle",
+        "cutout",
+        "bolt circle",
+        "flange recess",
+        "heat-set insert",
+        "datasheet",
+        "audio",
+        "envelope"
+      ],
+      "use_for": [
+        "audio-product",
+        "electronics-enclosure",
+        "freeform-product-shell",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/speaker-driver-mount/reference.json",
+      "assets": {
+        "step": "models/speaker-driver-mount/speaker-driver-mount.step",
+        "3mf": "models/speaker-driver-mount/speaker-driver-mount.3mf",
+        "preview": "models/speaker-driver-mount/preview.png",
+        "notes": "models/speaker-driver-mount/README.md"
+      }
+    },
+    {
+      "id": "spline-profile-bottle-with-cap",
+      "name": "Spline-profile bottle with cap",
+      "summary": "A printed bottle with a 28-400 neck finish and a printed screw cap: a body revolved from a spline side profile, a lofted shoulder tangent to the body and the neck, a one-turn thread at the finish's sizes, and a capacity parameter that sets the body's length while the neck, thread and cap stay fixed.",
+      "teaches": "A spline-profile body of revolution whose inside volume is exactly linear in its height (the spline's points sit at fixed shares of the height), so a capacity parameter can drive the length; a shoulder loft with g1 continuity at both ends; a standard neck finish (28-400) as named parameters with the cap's thread derived from the bottle's groove; the datum on the finish top so capacity changes never move the neck.",
+      "tags": [
+        "bottle",
+        "cap",
+        "closure",
+        "28-400",
+        "neck finish",
+        "thread",
+        "coil",
+        "spline",
+        "revolve",
+        "loft",
+        "shoulder",
+        "capacity",
+        "screw-top",
+        "fdm"
+      ],
+      "use_for": [
+        "screw-top-container",
+        "freeform-product-shell"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/spline-profile-bottle-with-cap/reference.json",
+      "assets": {
+        "step": "models/spline-profile-bottle-with-cap/spline-profile-bottle-with-cap.step",
+        "3mf": "models/spline-profile-bottle-with-cap/spline-profile-bottle-with-cap.3mf",
+        "preview": "models/spline-profile-bottle-with-cap/preview.png",
+        "notes": "models/spline-profile-bottle-with-cap/README.md"
+      }
+    },
+    {
+      "id": "split-shell-seam-with-captive-screws",
+      "name": "Split-shell seam with captive screws",
+      "summary": "A printed box split into a Base Shell and a Top Shell, with a Raspberry Pi 4 already installed on M2.5 standoffs. A lip on the Base Shell locates the Top Shell, four M3 x 16 screws close the seam into heat-set inserts, and a printed washer threaded on each screw keeps it in the Top Shell when undone.",
+      "teaches": "Keeping seam alignment, screw reach and retention apart in a split shell: a lip locates the shells before any screw engages; each head seat is derived from the seam height and the screw length so the same screw always reaches the same depth into its insert; a printed washer in a pocket that floats more than one thread pitch keeps each screw captive; and the driver paths are checked with the internals in.",
+      "tags": [
+        "joinery",
+        "joint",
+        "split shell",
+        "seam",
+        "parting line",
+        "captive screw",
+        "retained screw",
+        "captive washer",
+        "heat-set insert",
+        "M3",
+        "M2.5",
+        "screw reach",
+        "driver access",
+        "tool access",
+        "locating lip",
+        "alignment",
+        "Raspberry Pi 4",
+        "fdm"
+      ],
+      "use_for": [
+        "electronics-enclosure",
+        "multi-part-printed-assembly",
+        "storage-box"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/split-shell-seam-with-captive-screws/reference.json",
+      "assets": {
+        "step": "models/split-shell-seam-with-captive-screws/split-shell-seam-with-captive-screws.step",
+        "3mf": "models/split-shell-seam-with-captive-screws/split-shell-seam-with-captive-screws.3mf",
+        "preview": "models/split-shell-seam-with-captive-screws/preview.png",
+        "notes": "models/split-shell-seam-with-captive-screws/README.md"
+      }
+    },
+    {
+      "id": "spring-loaded-push-button",
+      "name": "Spring-loaded push button",
+      "summary": "A square panel push button: a printed plunger in a flanged housing, pushed up by a Lee Spring LC 022B 05 S compression spring and held by two snap hooks in windows in the housing walls; half way down two flexing bumps click over ridges, and the cap landing on the flange is the travel stop, placed so the spring is never pressed closer than 1.6 mm to its solid height.",
+      "teaches": "Sizing a spring pocket from a purchased spring's datasheet so the travel stop protects it: the installed length is the free length less a preload, the housing depth follows the travel, and the spring's length on the stop (installed length less travel) is checked against its solid height plus a margin over the whole travel range; retention, stop and detent are three separate features, each placed from the same travel parameter.",
+      "tags": [
+        "push button",
+        "button",
+        "compression spring",
+        "spring pocket",
+        "travel stop",
+        "snap hook",
+        "snap fit",
+        "retention",
+        "detent",
+        "click",
+        "flexure",
+        "cantilever",
+        "panel mount",
+        "Lee Spring",
+        "poses",
+        "mechanism",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/spring-loaded-push-button/reference.json",
+      "assets": {
+        "step": "models/spring-loaded-push-button/spring-loaded-push-button.step",
+        "3mf": "models/spring-loaded-push-button/spring-loaded-push-button.3mf",
+        "preview": "models/spring-loaded-push-button/preview.png",
+        "notes": "models/spring-loaded-push-button/README.md"
+      }
+    },
+    {
+      "id": "stepped-lap-seam",
+      "name": "Stepped lap seam",
+      "summary": "A rectangular housing printed in two sections joins at a stepped lap: an inner lip on one section's wall slides under a rebate in the other's, so the outside stays flush and the seam shows only as a line. The wall thickness is measured inwards from a fixed outer size, so changing it never moves the outside.",
+      "teaches": "Splitting a housing that's too long for the bed without a visible step: half the wall continues past the seam as a tongue and the other section's wall is thinned to take it, each half less half the gap. Also: driving the outside from its own dimensions and the wall inwards from them, so a thickness change leaves the exterior silhouette alone.",
+      "tags": [
+        "joinery",
+        "joint",
+        "lap joint",
+        "rebate",
+        "rabbet",
+        "tongue",
+        "seam",
+        "split housing",
+        "flush",
+        "shell",
+        "wall thickness",
+        "print bed too small",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure",
+        "freeform-product-shell"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/stepped-lap-seam/reference.json",
+      "assets": {
+        "step": "models/stepped-lap-seam/stepped-lap-seam.step",
+        "3mf": "models/stepped-lap-seam/stepped-lap-seam.3mf",
+        "preview": "models/stepped-lap-seam/preview.png",
+        "notes": "models/stepped-lap-seam/README.md"
+      }
+    },
+    {
+      "id": "tabbed-corner-with-wedge-key",
+      "name": "Tabbed corner with wedge key",
+      "summary": "A flat-pack 90 degree corner: Panel B's two tabs pass through slots in upright Panel A and stand out past its outside face, and a 1 in 6 tapered Wedge dropped through a slot in each tab bears on A's outside face and the slot's sloped outer face, so driving it down pulls B's shoulder tight against A (a tusk tenon). No glue or screws; knock the Wedges up to take it apart.",
+      "teaches": "Locating with tabs and pulling tight with a taper: the tabs and slots set position, and the Wedge turns a downward tap into a pull along the tab, about 1/6 of its travel. Also: setting the tab slot's inner face inside the other panel's outside face so the Wedge can only bear where it pulls, and sizing the Wedge so its home position is exact contact.",
+      "tags": [
+        "joinery",
+        "joint",
+        "tusk tenon",
+        "wedge",
+        "taper",
+        "tab and slot",
+        "mortise",
+        "flat pack",
+        "knock-down",
+        "corner",
+        "90 degree",
+        "box",
+        "frame",
+        "no fasteners",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "organizer-system",
+        "storage-box"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/tabbed-corner-with-wedge-key/reference.json",
+      "assets": {
+        "step": "models/tabbed-corner-with-wedge-key/tabbed-corner-with-wedge-key.step",
+        "3mf": "models/tabbed-corner-with-wedge-key/tabbed-corner-with-wedge-key.3mf",
+        "preview": "models/tabbed-corner-with-wedge-key/preview.png",
+        "notes": "models/tabbed-corner-with-wedge-key/README.md"
+      }
+    },
+    {
+      "id": "teardrop-puck",
+      "name": "Teardrop puck",
+      "summary": "A 100 x 55 mm, 12 mm high puck whose footprint is a round head and a narrow round tail joined by tangent shoulders, with one constant round on the top edge.",
+      "teaches": "Widening a tail without touching the shoulder station, length or height: build the footprint from two circles and their outer tangent lines so the outline is convex and a shoulder cannot gain an inflection, then round the top edge once.",
+      "tags": [
+        "teardrop",
+        "puck",
+        "footprint",
+        "tangent",
+        "extrude",
+        "fillet",
+        "organic",
+        "shape study",
+        "convex"
+      ],
+      "use_for": [
+        "organic-shape-study",
+        "freeform-product-shell",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/teardrop-puck/reference.json",
+      "assets": {
+        "step": "models/teardrop-puck/teardrop-puck.step",
+        "3mf": "models/teardrop-puck/teardrop-puck.3mf",
+        "preview": "models/teardrop-puck/preview.png",
+        "notes": "models/teardrop-puck/README.md"
+      }
+    },
+    {
+      "id": "twist-coupon",
+      "name": "Twist coupon",
+      "summary": "A single-body shape study: a 68 mm long loft from a 48 x 18 mm rounded rectangle to a 36 x 12 mm rounded rectangle clocked about the length axis, with matching corners and one clocked middle section.",
+      "teaches": "Twisting the end of a lofted bar without pinching the middle or swapping corners: identical corner-by-corner section construction, the end turned by an angle parameter through rotated point expressions, and a middle section clocked by half the angle at the average size so the twist runs evenly and the section never shrinks below the straight taper.",
+      "tags": [
+        "loft",
+        "twist",
+        "clocking",
+        "rounded rectangle",
+        "coupon",
+        "organic",
+        "section",
+        "shape study",
+        "zebra",
+        "hourglass"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "organic-shape-study"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/twist-coupon/reference.json",
+      "assets": {
+        "step": "models/twist-coupon/twist-coupon.step",
+        "3mf": "models/twist-coupon/twist-coupon.3mf",
+        "preview": "models/twist-coupon/preview.png",
+        "notes": "models/twist-coupon/README.md"
+      }
+    },
+    {
+      "id": "twisted-ribbon-desk-light",
+      "name": "Twisted ribbon desk light",
+      "summary": "A desk light whose arm is one ribbon: lofted through twelve elliptical sections that change width and thickness, it rises from a printed base, bends over on a 90 deg arc and runs out as a head that twists along its length; under the head a helical T-slot holds a 10 mm LED strip and a printed translucent diffuser that screws out of the tip, and a wire bore runs up inside the riser and bend.",
+      "teaches": "Bending, tapering and twisting one body with a loft through changing sections kept square to a line-arc-line spine (the centerline option), and making a removable part follow a twisted body: sweep the slot and the part along a straight line with one twist rate, so the slot is a helicoid and the part leaves it by a screw motion that a single solid.move (turn plus slide) drives and an interference sweep can check.",
+      "tags": [
+        "lamp",
+        "desk light",
+        "led",
+        "led strip",
+        "neopixel",
+        "ribbon",
+        "twist",
+        "helix",
+        "helicoid",
+        "loft",
+        "centerline",
+        "spine",
+        "taper",
+        "bend",
+        "freeform",
+        "surfacing",
+        "diffuser",
+        "t-slot",
+        "screw motion",
+        "insertion path",
+        "wire bore",
+        "cable",
+        "base",
+        "tenon",
+        "heat-set insert"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/twisted-ribbon-desk-light/reference.json",
+      "assets": {
+        "step": "models/twisted-ribbon-desk-light/twisted-ribbon-desk-light.step",
+        "3mf": "models/twisted-ribbon-desk-light/twisted-ribbon-desk-light.3mf",
+        "preview": "models/twisted-ribbon-desk-light/preview.png",
+        "notes": "models/twisted-ribbon-desk-light/README.md"
+      }
+    },
+    {
+      "id": "undulating-catchall-tray",
+      "name": "Undulating catchall tray",
+      "summary": "A printed catchall tray with a lobed, nonplanar rim: three high points and three low points, each its own height parameter, on a revolved wall that leaves a flat upright foot band curvature-continuously, with three seats for clear stick-on bumpers.",
+      "teaches": "Driving a nonplanar rim from independent node heights: cut a revolved, shelled wall from above with two lofts through upright section rectangles every 15 deg, each section's height a smootherstep blend of its two nearest nodes so a node's parameter moves only the sections within 60 deg of it, and the lofts' g2 end continuity joins them without a crease.",
+      "tags": [
+        "tray",
+        "catchall",
+        "bowl",
+        "dish",
+        "valet tray",
+        "freeform",
+        "surfacing",
+        "nonplanar rim",
+        "undulating",
+        "lobes",
+        "wavy rim",
+        "loft",
+        "section",
+        "smootherstep",
+        "g2",
+        "curvature continuous",
+        "continuity",
+        "zebra",
+        "thickness",
+        "bumper",
+        "bumpon",
+        "revolve",
+        "shell"
+      ],
+      "use_for": [
+        "freeform-product-shell",
+        "organizer-system",
+        "storage-box"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/undulating-catchall-tray/reference.json",
+      "assets": {
+        "step": "models/undulating-catchall-tray/undulating-catchall-tray.step",
+        "3mf": "models/undulating-catchall-tray/undulating-catchall-tray.3mf",
+        "preview": "models/undulating-catchall-tray/preview.png",
+        "notes": "models/undulating-catchall-tray/README.md"
+      }
+    },
+    {
+      "id": "universal-joint-coupling",
+      "name": "Universal joint coupling",
+      "summary": "A single Cardan joint for two shafts of different sizes: a printed Spider carries four 4 x 12 mm dowel pins, two in each yoke's ears, a printed clip over each ear covers the pin's end, and each yoke's hub grips its shaft with an M3 cup-point set screw in an M3 insert. Working angle 30 degrees; the yokes clear each other by 2.1 mm there.",
+      "teaches": "Keeping a joint's centre and working angle fixed while the shafts change: everything round the joint (the Spider, the ears, the bridges, the clips) is sized only from the pins and the angle, and the bridges sit far enough out that the other yoke's ear tips clear them at the working angle (14 sin 30 + 5 cos 30 = 11.3 mm < 14 mm); only the hubs' bores follow d1 and d2. The two joint freedoms, ax and ay, place the Spider and the Output Yoke for clash checks in any bend.",
+      "tags": [
+        "universal joint",
+        "u-joint",
+        "cardan joint",
+        "hooke's joint",
+        "coupling",
+        "shaft coupling",
+        "dowel pin",
+        "spider",
+        "yoke",
+        "set screw",
+        "mechanism",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly",
+        "replacement-part"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/universal-joint-coupling/reference.json",
+      "assets": {
+        "step": "models/universal-joint-coupling/universal-joint-coupling.step",
+        "3mf": "models/universal-joint-coupling/universal-joint-coupling.3mf",
+        "preview": "models/universal-joint-coupling/preview.png",
+        "notes": "models/universal-joint-coupling/README.md"
+      }
+    },
+    {
+      "id": "usb-foot-pedal",
+      "name": "USB foot pedal (Hall effect)",
+      "summary": "A Hall-effect USB foot pedal: a pedal arm pivots on printed stub axles in slotted cheeks held by two pivot caps, a compression spring lifts it to a rest post, and pressing it swings a 6 x 2 mm magnet in a carrier towards an A1324 linear Hall sensor on a bracket until the arm meets an adjustable M3 stop screw; a QT Py RP2040 in a pocket at the back reads the sensor and talks USB.",
+      "teaches": "Placing every fixed part that meets a swinging arm from the arm's own geometry at a named angle: the rest post at rest_angle, the stop boss, sensor and spring seat at the lowest stop the base allows. The stop screw then sets the travel without reprinting anything, and a swing check at rest, mid travel and stop shows the clearances and the magnet-to-sensor gap at each.",
+      "tags": [
+        "foot pedal",
+        "pedal",
+        "hall effect",
+        "hall sensor",
+        "a1324",
+        "magnet",
+        "usb",
+        "qt py",
+        "rp2040",
+        "pivot",
+        "spring",
+        "adjustable stop",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "multi-part-printed-assembly",
+        "electronics-enclosure"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/usb-foot-pedal/reference.json",
+      "assets": {
+        "step": "models/usb-foot-pedal/usb-foot-pedal.step",
+        "3mf": "models/usb-foot-pedal/usb-foot-pedal.3mf",
+        "preview": "models/usb-foot-pedal/preview.png",
+        "notes": "models/usb-foot-pedal/README.md"
+      }
+    },
+    {
+      "id": "wall-hook-keyhole",
+      "name": "Wall hook with keyhole mount",
+      "summary": "A wall hook with a gusseted arm and upturned tip that hangs on one M3 socket head screw through a keyhole in its back plate.",
+      "teaches": "A keyhole slot for a screw head (entry, shank slot through a thin lip, head channel behind it) sized from the screw's standard head, and a load path from the arm through a gusset into the back plate, all in one side profile so it prints on its side.",
+      "tags": [
+        "wall hook",
+        "keyhole",
+        "keyhole slot",
+        "hanger",
+        "gusset",
+        "rib",
+        "load path",
+        "m3",
+        "socket head",
+        "fdm",
+        "print on side"
+      ],
+      "use_for": [
+        "wall-mount"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/wall-hook-keyhole/reference.json",
+      "assets": {
+        "step": "models/wall-hook-keyhole/wall-hook-keyhole.step",
+        "3mf": "models/wall-hook-keyhole/wall-hook-keyhole.3mf",
+        "preview": "models/wall-hook-keyhole/preview.png",
+        "notes": "models/wall-hook-keyhole/README.md"
+      }
+    },
+    {
+      "id": "worm-drive-turntable",
+      "name": "Worm drive turntable",
+      "summary": "A lazy-Susan turntable driven by a worm: the platter rides on three 623 rollers at its rim and carries a helical worm wheel on three screws, located radially by a 608 on a stub axle. A single-start worm with its own 8 mm stubs runs in two 608s held in split blocks, coupled to a NEMA 17 on the base's bracket. The wheel's tooth count sets the ratio, and the centre distance, the worm, its blocks and the motor follow it.",
+      "teaches": "Making a worm pair parametric: the worm thread is a trapezoid coiled round its core, the wheel's teeth an involute outline patterned in its sketch and swept up the axis with the worm's lead angle as twist, so the wheel's tooth count drives the centre distance and everything mounted on the worm's side follows, while the platter, the rollers and every height stay put. Also: a lazy Susan that takes the load on rim rollers and leaves the centre bearing to locate only; a worm carried in its own bearings in split blocks so the wheel can pass the motor; a lead angle small enough that the worm should hold the platter.",
+      "tags": [
+        "turntable",
+        "lazy susan",
+        "worm",
+        "worm wheel",
+        "worm gear",
+        "helical",
+        "self-locking",
+        "nema 17",
+        "stepper",
+        "608 bearing",
+        "623 bearing",
+        "rollers",
+        "coupler",
+        "split bearing block",
+        "assembly",
+        "exploded",
+        "subassemblies",
+        "fdm"
+      ],
+      "use_for": [
+        "motorized-product",
+        "multi-part-printed-assembly"
+      ],
+      "source_validation": "validated_cad",
+      "target_cad_import": "not_tested",
+      "target_cad_native_rebuild": "not_tested",
+      "reference": "models/worm-drive-turntable/reference.json",
+      "assets": {
+        "step": "models/worm-drive-turntable/worm-drive-turntable.step",
+        "3mf": "models/worm-drive-turntable/worm-drive-turntable.3mf",
+        "preview": "models/worm-drive-turntable/preview.png",
+        "notes": "models/worm-drive-turntable/README.md"
+      }
+    }
+  ]
+}
