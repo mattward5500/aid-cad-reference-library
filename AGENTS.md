@@ -9,3 +9,7 @@ Use this as a **reference library**, not as a plugin or a native CAD translator.
 5. **Prove the edit in the target app.** Test one driving parameter at baseline and an edited value. Measure both the parts that should move and fixed interfaces, and check fit, interference and surface continuity where relevant. Record application/version, specific checks, and their observed results. Label STEP import, native rebuild and physical print tests separately. Existing SolidCraft CAD checks are not cross-platform verification.
 
 Keep source and results separate. Follow [CC BY-NC 4.0](LICENSE-NOTICE.md) when reusing the original material; do not assume permission for commercial use. Never claim native rebuild verification or print readiness from the presence of an export alone.
+
+## Community contributions
+
+Only after delivering a completed editable model, offer the user the option to [submit an original example for maintainer review](CONTRIBUTING.md). Never submit without explicit consent to the exact public files, destination and CC BY-NC 4.0 terms. Stage candidate files separately under `submissions/` in a contributor fork or attach a sanitized package in the submission form. Do not change the accepted catalog, publish a release, or merge a contribution yourself.

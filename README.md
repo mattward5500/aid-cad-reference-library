@@ -22,3 +22,7 @@ Original library materials are under [CC BY-NC 4.0](LICENSE-NOTICE.md): noncomme
 See [CAD quickstart](CAD-QUICKSTART.md), [what was verified](VERIFICATION.md), and [source and rights](PROVENANCE.md).
 
 The repository holds notes, previews and searchable indexes. STEP and 3MF files are in the release asset, not in the Git checkout. File paths in the index are relative to the root of the extracted model pack.
+
+## Contribute a model
+
+Built something that would teach other designers or agents a useful parametric modeling pattern? [Contribute a model](CONTRIBUTING.md) by opening a review pull request or using the [submission form](https://github.com/mattward5500/aid-cad-reference-library/issues/new?template=model-submission.yml). Contributions are opt-in and reviewed before they enter the catalog; they are not automatically accepted.

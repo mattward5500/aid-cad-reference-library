@@ -1,0 +1,60 @@
+name: Submit a CAD model
+description: Propose an original parametric CAD example for maintainer review
+title: "[Model submission] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This is a public review request, not an accepted library entry. Read [the contribution guide](https://github.com/mattward5500/aid-cad-reference-library/blob/main/CONTRIBUTING.md). Do not attach private or third-party CAD.
+  - type: input
+    id: model
+    attributes:
+      label: Model name and ID
+      placeholder: e.g. keyed-snap-lid
+    validations:
+      required: true
+  - type: textarea
+    id: pattern
+    attributes:
+      label: What does it teach?
+      description: Explain the original design intent and reusable modeling pattern.
+    validations:
+      required: true
+  - type: input
+    id: cad
+    attributes:
+      label: CAD application and version
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Model package
+      description: Attach a sanitized ZIP here or link to a stable public package. Include native editable model, recipe, STEP, preview, readme and validation notes; add 3MF when applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Validation, limitations and tests not run
+      description: Include nominal rebuild, measurements, driving parameter changes, interfaces, interference, and any physical tests actually performed.
+    validations:
+      required: true
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Attribution and source links
+      description: Credit name or GitHub handle, references reused, AI tools and specifications.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Rights and public review
+      options:
+        - label: I own or have permission to share and license the original submitted material and have excluded private information and restricted third-party files.
+          required: true
+        - label: I license my original contribution under CC BY-NC 4.0, understand this submission is public, and authorize the maintainers to curate and redistribute it under that license.
+          required: true
+        - label: I understand that the maintainers decide whether to accept the model; submission alone does not mean inclusion or validation.
+          required: true
