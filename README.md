@@ -2,6 +2,8 @@
 
 100 original CAD examples from AI Design Studio, packaged as design references for CAD tools that accept STEP. Use the catalog to find an example, the build notes to understand its design intent, and the STEP to inspect its shape. No SolidCraft installation is required to browse this library or use its exported files in a compatible tool.
 
+**Watch the video:** [Turn Any Sketch Into a 3D Model With AI (Free SolidCraft Workflow)](https://youtu.be/1PUXXeKYWsw). See how the reference library was built and how it supports the modeling workflow.
+
 ## License
 
 Original library materials are under [CC BY-NC 4.0](LICENSE-NOTICE.md): noncommercial reuse with attribution.
