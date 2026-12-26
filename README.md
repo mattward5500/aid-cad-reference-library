@@ -15,6 +15,10 @@ Original library materials are under [CC BY-NC 4.0](LICENSE-NOTICE.md): noncomme
 3. Open the chosen model folder. Read its build notes and `reference.json`, then import the matching STEP as reference geometry. Use 3MF for slicer reference and the PNG for a quick preview.
 4. For an editable model, rebuild the relevant features natively in your target CAD app. A STEP import does not bring over the original timeline, constraints, user parameters, material library, or active joints.
 
+## Native SolidCraft download
+
+SolidCraft users can download the [native model pack](https://github.com/mattward5500/aid-cad-reference-library/releases/tag/v0.1.2-solidcraft.1): 100 original editable `.sc` designs with named parameters, feature history, previews and notes. This is a separate package for the Parts Library panel; the universal STEP/3MF release above is unchanged. Both packages use CC BY-NC 4.0.
+
 ## Good first examples
 
 - [Speaker driver mount](models/speaker-driver-mount/README.md): widen a baffle without moving the mounting pattern or cutout.
